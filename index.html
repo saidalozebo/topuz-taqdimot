@@ -1,0 +1,1316 @@
+<!doctype html>
+<html lang="uz"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Top.uz — platforma taqdimoti</title>
+<meta name="description" content="Top.uz — O‘zbekiston uchun jonli savdo marketpleysi: xaridor sayti, mobil ilova, sotuvchi kabineti va admin panel.">
+<meta property="og:title" content="Top.uz — platforma taqdimoti">
+<meta property="og:description" content="Jonli efirdan xarid: sayt, mobil ilova, sotuvchi kabineti va admin panel.">
+<meta property="og:image" content="img/app-03-home.jpg">
+<link rel="icon" href="logo.png">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400..800&display=swap">
+<style>
+html,body{margin:0;background:#0f0b10;}
+body{padding:24px 16px 48px;display:flex;flex-direction:column;align-items:center;gap:20px;font-family:Inter,Arial,sans-serif}
+.frame{width:100%;max-width:1280px;aspect-ratio:16/9;position:relative;overflow:hidden;border-radius:10px;box-shadow:0 10px 40px rgba(0,0,0,.45);background:#fff}
+.slide{position:absolute;left:0;top:0;width:1920px;height:1080px;transform-origin:0 0}
+.slide>section{position:relative;width:1920px;height:1080px;box-sizing:border-box;overflow:hidden}
+.slide *{box-sizing:border-box}
+.slide p,.slide h1,.slide h2,.slide h3,.slide h4,.slide ul,.slide ol,.slide figure{margin:0}
+.slide ul,.slide ol{padding-left:1.2em}
+.slide img{max-width:none}
+.slide aside{display:none}
+footer{color:#b7a9b0;font-size:14px;text-align:center;max-width:1280px}
+</style></head><body>
+<div class="frame"><div class="slide"><section id="cover" data-transition="fade" style="background:#17121A;color:#FBF7F5;font-family:'Inter', Arial, sans-serif;padding:128px;display:flex;flex-direction:column;justify-content:space-between">
+<div style="position:absolute;left:1180px;top:0px;width:740px;height:1080px;background:linear-gradient(160deg, #E11D48 0%, #F97316 100%)"></div>
+<img src="img/app-03-home.jpg" alt="Top.uz mobil ilovasining bosh ekrani" style="position:absolute;left:1330px;top:150px;width:360px;height:779px;object-fit:cover;border-radius:40px;border:8px solid #17121A;box-shadow:0 40px 100px rgba(23,18,26,0.45)">
+<div style="display:flex;align-items:center;gap:20px">
+<div style="width:72px;height:72px;background:#E11D48;border-radius:18px;display:flex;align-items:center;justify-content:center"><p style="font-size:44px;font-weight:800;color:#FBF7F5">T</p></div>
+<p style="font-size:40px;font-weight:800;letter-spacing:-1px">Top.uz</p>
+</div>
+<div style="display:flex;flex-direction:column;gap:32px;width:960px">
+<p style="font-size:26px;font-weight:700;letter-spacing:4px;text-transform:uppercase;color:#F97316">Platforma taqdimoti</p>
+<h1 style="font-size:104px;font-weight:800;line-height:1.02;letter-spacing:-3px">Efirda ko‘ring, shu zahoti sotib oling</h1>
+<p style="font-size:32px;line-height:1.4;color:#CFC3CA">O‘zbekiston uchun jonli savdo marketpleysi — sayt, mobil ilova, sotuvchi kabineti va admin panel. Hammasi bitta taqdimotda, haqiqiy ekranlar bilan.</p>
+</div>
+<p style="font-size:24px;color:#9C8F97">Oktabr 2026 · Barcha skrinshotlar ishlab turgan tizimdan, demo ma’lumotlar bilan olingan</p>
+<aside>Taqdimot Top.uz platformasining hozirgi holatini ko‘rsatadi. Skrinshotlar GitHub Actions’da loyihaning o‘zini (API, web, Flutter ilova) ishga tushirib, demo do‘konlar, mahsulotlar, buyurtmalar va jonli efir bilan avtomatik olindi.</aside>
+</section>
+</div></div>
+<div class="frame"><div class="slide"><section id="nima" style="background:#FBF7F5;color:#1B1520;font-family:'Inter', Arial, sans-serif;padding:96px 112px 96px;display:flex;flex-direction:column;justify-content:space-between">
+<div style="display:flex;flex-direction:column;gap:24px;width:1500px">
+<p style="font-size:24px;font-weight:700;letter-spacing:3px;text-transform:uppercase;color:#E11D48">Top.uz nima</p>
+<h2 style="font-size:72px;font-weight:800;line-height:1.08;letter-spacing:-2px">Sotuvchi jonli efirda mahsulotni ko‘rsatadi — xaridor efirdan chiqmasdan sotib oladi</h2>
+</div>
+<div style="display:flex;gap:32px">
+<div style="flex:1;display:flex;flex-direction:column;gap:16px;background:#FFFFFF;padding:44px;border-radius:24px;border:1px solid #EDE4E0">
+<x-icon name="Play" style="color:#E11D48;width:56px;height:56px"></x-icon>
+<h3 style="font-size:36px;font-weight:700">Jonli efir</h3>
+<p style="font-size:26px;line-height:1.45;color:#5E5664">Do‘kon telefonidan efirga chiqadi, mahsulotni ekranga «pin» qiladi, chatda savollarga javob beradi. Efir narxi va flash-chegirmalar faqat efir paytida amal qiladi.</p>
+</div>
+<div style="flex:1;display:flex;flex-direction:column;gap:16px;background:#FFFFFF;padding:44px;border-radius:24px;border:1px solid #EDE4E0">
+<x-icon name="Clock" style="color:#F97316;width:56px;height:56px"></x-icon>
+<h3 style="font-size:36px;font-weight:700">Top Soat</h3>
+<p style="font-size:26px;line-height:1.45;color:#5E5664">Har kuni 20:00–22:00 — butun platforma bitta umumiy efirda. 30 daqiqalik slotlar, har birida 4 tagacha do‘kon, oxirgi 30 daqiqa — «oltin chegirma».</p>
+</div>
+<div style="flex:1;display:flex;flex-direction:column;gap:16px;background:#FFFFFF;padding:44px;border-radius:24px;border:1px solid #EDE4E0">
+<x-icon name="Trust" style="color:#E11D48;width:56px;height:56px"></x-icon>
+<h3 style="font-size:36px;font-weight:700">Naqd to‘lov</h3>
+<p style="font-size:26px;line-height:1.45;color:#5E5664">Hozircha to‘lov yetkazib berilganda naqd. Platforma komissiyasi va Top.uz promokodlari ikki tomonlama buxgalteriya (ledger) orqali hisoblanadi.</p>
+</div>
+</div>
+<p style="font-size:26px;color:#5E5664">Asosiy til — o‘zbek (lotin), saytda rus tili ham bor. Ton — oddiy, iliq, rasmiy emas.</p>
+</section>
+</div></div>
+<div class="frame"><div class="slide"><section id="tarkib" style="background:#FBF7F5;color:#1B1520;font-family:'Inter', Arial, sans-serif;padding:80px 112px 72px;display:flex;flex-direction:column;gap:40px">
+<div style="display:flex;flex-direction:column;gap:8px">
+<p style="font-size:24px;font-weight:700;letter-spacing:3px;text-transform:uppercase;color:#E11D48">Platforma tarkibi</p>
+<h2 style="font-size:56px;font-weight:800;line-height:1.1;letter-spacing:-1px">To‘rtta ilova — bitta tizim</h2>
+</div>
+<div style="display:grid;grid-template-columns:1fr 1fr 1fr 1fr;gap:28px">
+<div style="display:flex;flex-direction:column;gap:16px;background:#FFFFFF;border-radius:20px;border:1px solid #EDE4E0;padding:20px 20px 32px;overflow:hidden">
+<img loading="lazy" src="img/shop-01-home.jpg" alt="Xaridor sayti bosh sahifasi" style="width:354px;height:221px;object-fit:cover;border-radius:12px">
+<h3 style="font-size:32px;font-weight:700">Xaridor sayti</h3>
+<p style="font-size:24px;line-height:1.4;color:#5E5664">top.uz va top.uz/ru — katalog, efirlar, savat, kabinet. Qidiruv tizimlari uchun SEO.</p>
+</div>
+<div style="display:flex;flex-direction:column;gap:16px;background:#FFFFFF;border-radius:20px;border:1px solid #EDE4E0;padding:20px 20px 32px;overflow:hidden">
+<img loading="lazy" src="img/app-08-lives.jpg" alt="Mobil ilova efirlar ekrani" style="width:354px;height:221px;object-fit:cover;border-radius:12px">
+<h3 style="font-size:32px;font-weight:700">Mobil ilova</h3>
+<p style="font-size:24px;line-height:1.4;color:#5E5664">Android va iOS (Flutter). Xarid, efir tomoshasi va sotuvchi uchun efir studiyasi.</p>
+</div>
+<div style="display:flex;flex-direction:column;gap:16px;background:#FFFFFF;border-radius:20px;border:1px solid #EDE4E0;padding:20px 20px 32px;overflow:hidden">
+<img loading="lazy" src="img/seller-01-home.jpg" alt="Sotuvchi kabineti bosh sahifasi" style="width:354px;height:221px;object-fit:cover;border-radius:12px">
+<h3 style="font-size:32px;font-weight:700">Sotuvchi kabineti</h3>
+<p style="font-size:24px;line-height:1.4;color:#5E5664">Anketa, mahsulotlar, buyurtmalar, efirlar, promokod, yetkazish, hisob-kitob.</p>
+</div>
+<div style="display:flex;flex-direction:column;gap:16px;background:#FFFFFF;border-radius:20px;border:1px solid #EDE4E0;padding:20px 20px 32px;overflow:hidden">
+<img loading="lazy" src="img/admin-01-overview.jpg" alt="Admin panel bosh sahifasi" style="width:354px;height:221px;object-fit:cover;border-radius:12px">
+<h3 style="font-size:32px;font-weight:700">Admin panel</h3>
+<p style="font-size:24px;line-height:1.4;color:#5E5664">Moderatsiya, nizolar, moliya, efir nazorati, sayt boshqaruvi, tizim holati. 2FA majburiy.</p>
+</div>
+</div>
+<div style="display:flex;align-items:center;gap:24px;background:#17121A;border-radius:20px;padding:32px 40px">
+<x-icon name="Database" style="color:#F97316;width:48px;height:48px"></x-icon>
+<p style="font-size:28px;line-height:1.4;color:#FBF7F5">Hammasi bitta API’ga ulanadi (NestJS + PostgreSQL + Redis). Fon ishlarini alohida worker bajaradi: SMS, muddati o‘tgan buyurtmalarni bekor qilish, efirlarni tugatish.</p>
+</div>
+</section>
+</div></div>
+<div class="frame"><div class="slide"><section id="oqim" style="background:#FBF7F5;color:#1B1520;font-family:'Inter', Arial, sans-serif;padding:80px 112px 72px;display:flex;flex-direction:column;gap:56px">
+<div style="display:flex;flex-direction:column;gap:8px">
+<p style="font-size:24px;font-weight:700;letter-spacing:3px;text-transform:uppercase;color:#E11D48">Asosiy oqim</p>
+<h2 style="font-size:56px;font-weight:800;line-height:1.1;letter-spacing:-1px">Bir buyurtma boshidan oxirigacha</h2>
+</div>
+<div style="display:grid;grid-template-columns:1fr 1fr 1fr;gap:28px">
+<div style="display:flex;flex-direction:column;gap:12px;background:#FFFFFF;border-radius:20px;border:1px solid #EDE4E0;padding:36px">
+<p style="font-size:48px;font-weight:800;color:#E11D48">1</p>
+<h3 style="font-size:32px;font-weight:700">Sotuvchi ariza beradi</h3>
+<p style="font-size:24px;line-height:1.4;color:#5E5664">6 qadamli anketa: yuridik ma’lumot, hujjatlar, do‘kon, bank hisobi, shartnoma. Moderator tekshirib tasdiqlaydi.</p>
+</div>
+<div style="display:flex;flex-direction:column;gap:12px;background:#FFFFFF;border-radius:20px;border:1px solid #EDE4E0;padding:36px">
+<p style="font-size:48px;font-weight:800;color:#E11D48">2</p>
+<h3 style="font-size:32px;font-weight:700">Mahsulot tekshiruvdan o‘tadi</h3>
+<p style="font-size:24px;line-height:1.4;color:#5E5664">Rasm, variant, narx, qoldiq va MXIK kodi bilan. Moderator ma’qullagach katalogda chiqadi.</p>
+</div>
+<div style="display:flex;flex-direction:column;gap:12px;background:#FFFFFF;border-radius:20px;border:1px solid #EDE4E0;padding:36px">
+<p style="font-size:48px;font-weight:800;color:#E11D48">3</p>
+<h3 style="font-size:32px;font-weight:700">Efir yoki katalog</h3>
+<p style="font-size:24px;line-height:1.4;color:#5E5664">Do‘kon efirga chiqadi (yoki Top Soat’da slot band qiladi), xaridor ko‘radi, savol beradi, «Sotib olish»ni bosadi.</p>
+</div>
+<div style="display:flex;flex-direction:column;gap:12px;background:#FFFFFF;border-radius:20px;border:1px solid #EDE4E0;padding:36px">
+<p style="font-size:48px;font-weight:800;color:#F97316">4</p>
+<h3 style="font-size:32px;font-weight:700">Checkout</h3>
+<p style="font-size:24px;line-height:1.4;color:#5E5664">Har do‘konga alohida buyurtma, viloyat bo‘yicha yetkazish narxi, promokod. Qoldiq shu zahoti band qilinadi.</p>
+</div>
+<div style="display:flex;flex-direction:column;gap:12px;background:#FFFFFF;border-radius:20px;border:1px solid #EDE4E0;padding:36px">
+<p style="font-size:48px;font-weight:800;color:#F97316">5</p>
+<h3 style="font-size:32px;font-weight:700">Tasdiq va yetkazish</h3>
+<p style="font-size:24px;line-height:1.4;color:#5E5664">Sotuvchi 24 soatda tasdiqlaydi (aks holda avtomatik bekor), jo‘natadi, kuryer naqd pulni oladi.</p>
+</div>
+<div style="display:flex;flex-direction:column;gap:12px;background:#FFFFFF;border-radius:20px;border:1px solid #EDE4E0;padding:36px">
+<p style="font-size:48px;font-weight:800;color:#F97316">6</p>
+<h3 style="font-size:32px;font-weight:700">Hisob-kitob</h3>
+<p style="font-size:24px;line-height:1.4;color:#5E5664">Yetkazilganda ledger’ga komissiya yoziladi; qaytarish bo‘lsa teskari yozuv. Xaridor sharh qoldiradi.</p>
+</div>
+</div>
+</section>
+</div></div>
+<div class="frame"><div class="slide"><section id="d-shop" data-transition="fade" style="background:#17121A;color:#FBF7F5;font-family:'Inter', Arial, sans-serif;padding:128px;display:flex;flex-direction:column;justify-content:center;gap:28px">
+<img loading="lazy" src="img/shop-05-product.jpg" alt="Mahsulot sahifasi" style="position:absolute;left:1000px;top:250px;width:832px;height:520px;object-fit:cover;border-radius:20px;box-shadow:0 40px 100px rgba(0,0,0,0.5)">
+<p style="font-size:160px;font-weight:800;line-height:1;color:#E11D48;width:760px">01</p>
+<h1 style="font-size:88px;font-weight:800;line-height:1.05;letter-spacing:-2px;width:780px">Xaridor sayti</h1>
+<p style="font-size:32px;line-height:1.4;color:#CFC3CA;width:760px">top.uz — mahsulotlarni ko‘rish, efirni tomosha qilish va sotib olish. Mehmon ham ko‘ra oladi; savat va buyurtma uchun SMS kod bilan kiriladi.</p>
+</section>
+</div></div>
+<div class="frame"><div class="slide"><section id="sh-home" style="background:#FBF7F5;color:#1B1520;font-family:'Inter', Arial, sans-serif;padding:80px 112px 72px;display:flex;flex-direction:column;gap:40px">
+<div style="display:flex;flex-direction:column;gap:8px">
+<p style="font-size:24px;font-weight:700;letter-spacing:3px;text-transform:uppercase;color:#E11D48">Xaridor sayti · top.uz</p>
+<h2 style="font-size:56px;font-weight:800;line-height:1.1;letter-spacing:-1px">Bosh sahifa</h2>
+</div>
+<div style="display:flex;gap:56px;align-items:start">
+<img loading="lazy" src="img/shop-01-home.jpg" alt="top.uz bosh sahifasi: e’lon, banner, kategoriyalar" style="width:1160px;height:725px;object-fit:contain;border-radius:16px;border:1px solid #E7DFDB;box-shadow:0 24px 64px rgba(27,21,32,0.12);background:#FFFFFF">
+<div style="flex:1;display:flex;flex-direction:column;gap:22px">
+<h3 style="font-size:30px;font-weight:700">Qanday ishlaydi</h3>
+<p style="font-size:25px;line-height:1.4;color:#463F4C;padding-left:20px;border-left:4px solid #E11D48">Tepadagi e’lon, bannerlar, kategoriyalar va bo‘limlar admin paneldan boshqariladi — kod o‘zgartirilmaydi.</p>
+<p style="font-size:25px;line-height:1.4;color:#463F4C;padding-left:20px;border-left:4px solid #E11D48">«Hozir efirda» bloki jonli efirlarni tomoshabin soni bo‘yicha ko‘rsatadi.</p>
+<p style="font-size:25px;line-height:1.4;color:#463F4C;padding-left:20px;border-left:4px solid #E11D48">Pastda: «Top Soat tanlovi», «Chegirmalar», «Yangi kelganlar» — faqat sotuvdagi mahsulotlar.</p>
+<p style="font-size:25px;line-height:1.4;color:#463F4C;padding-left:20px;border-left:4px solid #E11D48">Yuqorida qidiruv, sevimlilar, savat va UZ/RU tugmasi.</p>
+</div>
+</div>
+</section>
+</div></div>
+<div class="frame"><div class="slide"><section id="sh-catalog" style="background:#FBF7F5;color:#1B1520;font-family:'Inter', Arial, sans-serif;padding:80px 112px 72px;display:flex;flex-direction:column;gap:40px">
+<div style="display:flex;flex-direction:column;gap:8px">
+<p style="font-size:24px;font-weight:700;letter-spacing:3px;text-transform:uppercase;color:#E11D48">Xaridor sayti · top.uz</p>
+<h2 style="font-size:56px;font-weight:800;line-height:1.1;letter-spacing:-1px">Katalog va kategoriya</h2>
+</div>
+<div style="display:flex;gap:40px">
+<div style="flex:1;display:flex;flex-direction:column;gap:20px">
+<img loading="lazy" src="img/shop-02-catalog.jpg" alt="Katalog: barcha kategoriyalar" style="width:828px;height:518px;object-fit:contain;border-radius:16px;border:1px solid #E7DFDB;box-shadow:0 20px 48px rgba(27,21,32,0.10);background:#FFFFFF">
+<div style="display:flex;flex-direction:column;gap:8px">
+<h3 style="font-size:28px;font-weight:700;line-height:1.2">Katalog — /katalog</h3>
+<p style="font-size:24px;line-height:1.4;color:#5E5664">Faol kategoriyalar daraxti, har biri MXIK kodi bilan. Admin yashirgan kategoriya va uning mahsulotlari saytdan avtomatik yo‘qoladi.</p>
+</div>
+</div>
+<div style="flex:1;display:flex;flex-direction:column;gap:20px">
+<img loading="lazy" src="img/shop-03-category.jpg" alt="Elektronika kategoriyasi sahifasi" style="width:828px;height:518px;object-fit:contain;border-radius:16px;border:1px solid #E7DFDB;box-shadow:0 20px 48px rgba(27,21,32,0.10);background:#FFFFFF">
+<div style="display:flex;flex-direction:column;gap:8px">
+<h3 style="font-size:28px;font-weight:700;line-height:1.2">Kategoriya sahifasi</h3>
+<p style="font-size:24px;line-height:1.4;color:#5E5664">Saralash (ko‘p sotilgan, yangi, arzon/qimmat), «Faqat chegirmadagilar». Kartochkada chegirma foizi, eski narx, reyting va do‘kon.</p>
+</div>
+</div>
+</div>
+</section>
+</div></div>
+<div class="frame"><div class="slide"><section id="sh-search" style="background:#FBF7F5;color:#1B1520;font-family:'Inter', Arial, sans-serif;padding:80px 112px 72px;display:flex;flex-direction:column;gap:40px">
+<div style="display:flex;flex-direction:column;gap:8px">
+<p style="font-size:24px;font-weight:700;letter-spacing:3px;text-transform:uppercase;color:#E11D48">Xaridor sayti · top.uz</p>
+<h2 style="font-size:56px;font-weight:800;line-height:1.1;letter-spacing:-1px">Qidiruv</h2>
+</div>
+<div style="display:flex;gap:56px;align-items:start">
+<img loading="lazy" src="img/shop-04-search.jpg" alt="«atlas» bo‘yicha qidiruv natijalari" style="width:1160px;height:725px;object-fit:contain;border-radius:16px;border:1px solid #E7DFDB;box-shadow:0 24px 64px rgba(27,21,32,0.12);background:#FFFFFF">
+<div style="flex:1;display:flex;flex-direction:column;gap:22px">
+<h3 style="font-size:30px;font-weight:700">Qanday ishlaydi</h3>
+<p style="font-size:25px;line-height:1.4;color:#463F4C;padding-left:20px;border-left:4px solid #E11D48">Lotin va kirill, turli apostroflar bir xil topiladi: «atlas», «атлас», «ko‘ylak», «ko'ylak».</p>
+<p style="font-size:25px;line-height:1.4;color:#463F4C;padding-left:20px;border-left:4px solid #E11D48">Mahsulot nomi, tavsifi, xususiyatlari va artikuli (SKU) bo‘yicha qidiradi, eng o‘xshashi birinchi (PostgreSQL trigram indeks).</p>
+<p style="font-size:25px;line-height:1.4;color:#463F4C;padding-left:20px;border-left:4px solid #E11D48">Natijalarni chegirma bo‘yicha filtrlash va saralash mumkin.</p>
+</div>
+</div>
+</section>
+</div></div>
+<div class="frame"><div class="slide"><section id="sh-product" style="background:#FBF7F5;color:#1B1520;font-family:'Inter', Arial, sans-serif;padding:80px 112px 72px;display:flex;flex-direction:column;gap:40px">
+<div style="display:flex;flex-direction:column;gap:8px">
+<p style="font-size:24px;font-weight:700;letter-spacing:3px;text-transform:uppercase;color:#E11D48">Xaridor sayti · top.uz</p>
+<h2 style="font-size:56px;font-weight:800;line-height:1.1;letter-spacing:-1px">Mahsulot sahifasi</h2>
+</div>
+<div style="display:flex;gap:56px;align-items:start">
+<img loading="lazy" src="img/shop-05-product.jpg" alt="Atlas ko‘ylak mahsulot sahifasi" style="width:1160px;height:725px;object-fit:contain;border-radius:16px;border:1px solid #E7DFDB;box-shadow:0 24px 64px rgba(27,21,32,0.12);background:#FFFFFF">
+<div style="flex:1;display:flex;flex-direction:column;gap:22px">
+<h3 style="font-size:30px;font-weight:700">Qanday ishlaydi</h3>
+<p style="font-size:25px;line-height:1.4;color:#463F4C;padding-left:20px;border-left:4px solid #E11D48">Rasm, reyting, narx va eski narx, variantlar (o‘lcham S/M/L), soni va «Savatga qo‘shish».</p>
+<p style="font-size:25px;line-height:1.4;color:#463F4C;padding-left:20px;border-left:4px solid #E11D48">Aniq qoldiq ko‘rsatilmaydi — faqat «bor» yoki «kam qoldi».</p>
+<p style="font-size:25px;line-height:1.4;color:#463F4C;padding-left:20px;border-left:4px solid #E11D48">Yetkazish, naqd to‘lov va 10 kunlik qaytarish sharti shu yerda yozilgan.</p>
+<p style="font-size:25px;line-height:1.4;color:#463F4C;padding-left:20px;border-left:4px solid #E11D48">Google uchun JSON-LD: reyting faqat haqiqiy sharhlar bo‘lsa chiqadi.</p>
+</div>
+</div>
+</section>
+</div></div>
+<div class="frame"><div class="slide"><section id="sh-reviews-store" style="background:#FBF7F5;color:#1B1520;font-family:'Inter', Arial, sans-serif;padding:80px 112px 72px;display:flex;flex-direction:column;gap:40px">
+<div style="display:flex;flex-direction:column;gap:8px">
+<p style="font-size:24px;font-weight:700;letter-spacing:3px;text-transform:uppercase;color:#E11D48">Xaridor sayti · top.uz</p>
+<h2 style="font-size:56px;font-weight:800;line-height:1.1;letter-spacing:-1px">Sharhlar va do‘kon sahifasi</h2>
+</div>
+<div style="display:flex;gap:40px">
+<div style="flex:1;display:flex;flex-direction:column;gap:20px">
+<img loading="lazy" src="img/shop-06-reviews.jpg" alt="Mahsulot sharhlari sahifasi" style="width:828px;height:518px;object-fit:contain;border-radius:16px;border:1px solid #E7DFDB;box-shadow:0 20px 48px rgba(27,21,32,0.10);background:#FFFFFF">
+<div style="display:flex;flex-direction:column;gap:8px">
+<h3 style="font-size:28px;font-weight:700;line-height:1.2">Sharhlar</h3>
+<p style="font-size:24px;line-height:1.4;color:#5E5664">Faqat mahsulot yetkazib berilgan xaridor baho beradi, har bir xaridga bitta. Yulduzlar taqsimoti, filtr, do‘kon javobi va shikoyat tugmasi bor.</p>
+</div>
+</div>
+<div style="flex:1;display:flex;flex-direction:column;gap:20px">
+<img loading="lazy" src="img/shop-07-store.jpg" alt="Atlas Saroy do‘kon sahifasi" style="width:828px;height:518px;object-fit:contain;border-radius:16px;border:1px solid #E7DFDB;box-shadow:0 20px 48px rgba(27,21,32,0.10);background:#FFFFFF">
+<div style="display:flex;flex-direction:column;gap:8px">
+<h3 style="font-size:28px;font-weight:700;line-height:1.2">Do‘kon — /dokon/slug</h3>
+<p style="font-size:24px;line-height:1.4;color:#5E5664">Logotip, reyting, «Tasdiqlangan sotuvchi» belgisi, obunachilar. «Obuna bo‘lish» — do‘kon efirga chiqqanda xabar keladi. Pastda efirlari va mahsulotlari.</p>
+</div>
+</div>
+</div>
+</section>
+</div></div>
+<div class="frame"><div class="slide"><section id="sh-lives" style="background:#FBF7F5;color:#1B1520;font-family:'Inter', Arial, sans-serif;padding:80px 112px 72px;display:flex;flex-direction:column;gap:40px">
+<div style="display:flex;flex-direction:column;gap:8px">
+<p style="font-size:24px;font-weight:700;letter-spacing:3px;text-transform:uppercase;color:#E11D48">Xaridor sayti · top.uz</p>
+<h2 style="font-size:56px;font-weight:800;line-height:1.1;letter-spacing:-1px">Efirlar va Top Soat afishasi</h2>
+</div>
+<div style="display:flex;gap:56px;align-items:start">
+<img loading="lazy" src="img/shop-08-lives.jpg" alt="Efirlar sahifasi: hozir efirda va yaqindagi efirlar" style="width:1160px;height:725px;object-fit:contain;border-radius:16px;border:1px solid #E7DFDB;box-shadow:0 24px 64px rgba(27,21,32,0.12);background:#FFFFFF">
+<div style="flex:1;display:flex;flex-direction:column;gap:22px">
+<h3 style="font-size:30px;font-weight:700">Qanday ishlaydi</h3>
+<p style="font-size:25px;line-height:1.4;color:#463F4C;padding-left:20px;border-left:4px solid #E11D48">«Hozir efirda» — jonli efirlar, qizil LIVE belgisi va tomoshabinlar soni bilan.</p>
+<p style="font-size:25px;line-height:1.4;color:#463F4C;padding-left:20px;border-left:4px solid #E11D48">«Yaqindagi efirlar» — «Eslatib qo‘y» tugmasi: efirdan 10 daqiqa oldin ilovada (va SMS’da) xabar.</p>
+<p style="font-size:25px;line-height:1.4;color:#463F4C;padding-left:20px;border-left:4px solid #E11D48">Pastda Top Soat afishasi: bugun, ertaga va keyingi kunlar, 20:00 dan 22:00 gacha slotlar.</p>
+</div>
+</div>
+</section>
+</div></div>
+<div class="frame"><div class="slide"><section id="sh-watch" style="background:#FBF7F5;color:#1B1520;font-family:'Inter', Arial, sans-serif;padding:80px 112px 72px;display:flex;flex-direction:column;gap:40px">
+<div style="display:flex;flex-direction:column;gap:8px">
+<p style="font-size:24px;font-weight:700;letter-spacing:3px;text-transform:uppercase;color:#E11D48">Xaridor sayti · top.uz</p>
+<h2 style="font-size:56px;font-weight:800;line-height:1.1;letter-spacing:-1px">Jonli efirni tomosha qilish</h2>
+</div>
+<div style="display:flex;gap:56px;align-items:start">
+<img loading="lazy" src="img/buyer-11-live-signed-in.jpg" alt="Efir sahifasi: video, chat va ekrandagi mahsulot" style="width:1160px;height:725px;object-fit:contain;border-radius:16px;border:1px solid #E7DFDB;box-shadow:0 24px 64px rgba(27,21,32,0.12);background:#FFFFFF">
+<div style="flex:1;display:flex;flex-direction:column;gap:22px">
+<h3 style="font-size:30px;font-weight:700">Qanday ishlaydi</h3>
+<p style="font-size:25px;line-height:1.4;color:#463F4C;padding-left:20px;border-left:4px solid #E11D48">Video Cloudflare Stream’dan keladi (demoda test rejimi — video o‘rnida belgi).</p>
+<p style="font-size:25px;line-height:1.4;color:#463F4C;padding-left:20px;border-left:4px solid #E11D48">Pastda «Hozir ekranda» — sotuvchi pin qilgan mahsulot, bir bosishda savatga, efir narxi bilan.</p>
+<p style="font-size:25px;line-height:1.4;color:#463F4C;padding-left:20px;border-left:4px solid #E11D48">Chat: telefon raqami va havola yozib bo‘lmaydi, 2 soniyada bitta xabar. Sotuvchi o‘chira va chetlata oladi.</p>
+<p style="font-size:25px;line-height:1.4;color:#463F4C;padding-left:20px;border-left:4px solid #E11D48">Efir ko‘pi bilan 2 soat; o‘zgarishlar real vaqtda keladi.</p>
+</div>
+</div>
+</section>
+</div></div>
+<div class="frame"><div class="slide"><section id="sh-share-login" style="background:#FBF7F5;color:#1B1520;font-family:'Inter', Arial, sans-serif;padding:80px 112px 72px;display:flex;flex-direction:column;gap:40px">
+<div style="display:flex;flex-direction:column;gap:8px">
+<p style="font-size:24px;font-weight:700;letter-spacing:3px;text-transform:uppercase;color:#E11D48">Xaridor sayti · top.uz</p>
+<h2 style="font-size:56px;font-weight:800;line-height:1.1;letter-spacing:-1px">Ulashish havolasi va kirish</h2>
+</div>
+<div style="display:flex;gap:40px">
+<div style="flex:1;display:flex;flex-direction:column;gap:20px">
+<img loading="lazy" src="img/shop-10-share.jpg" alt="Efirni ulashish sahifasi: boshlanishigacha taymer" style="width:828px;height:518px;object-fit:contain;border-radius:16px;border:1px solid #E7DFDB;box-shadow:0 20px 48px rgba(27,21,32,0.10);background:#FFFFFF">
+<div style="display:flex;flex-direction:column;gap:8px">
+<h3 style="font-size:28px;font-weight:700;line-height:1.2">Ulashish sahifasi — /l/id</h3>
+<p style="font-size:24px;line-height:1.4;color:#5E5664">Sotuvchi Telegram va Instagram’ga tashlaydigan havola: efirgacha taymer, Top Soat sloti, «Eslatib qo‘y» va efirdagi mahsulotlar.</p>
+</div>
+</div>
+<div style="flex:1;display:flex;flex-direction:column;gap:20px">
+<img loading="lazy" src="img/shop-12-login.jpg" alt="Xaridor kirish sahifasi" style="width:828px;height:518px;object-fit:contain;border-radius:16px;border:1px solid #E7DFDB;box-shadow:0 20px 48px rgba(27,21,32,0.10);background:#FFFFFF">
+<div style="display:flex;flex-direction:column;gap:8px">
+<h3 style="font-size:28px;font-weight:700;line-height:1.2">Kirish — /kirish</h3>
+<p style="font-size:24px;line-height:1.4;color:#5E5664">Parol yo‘q: telefon raqam va 6 xonali SMS kod (2 daqiqa, 5 urinish). Kirgach xaridor aynan qaytgan sahifasiga qaytadi.</p>
+</div>
+</div>
+</div>
+</section>
+</div></div>
+<div class="frame"><div class="slide"><section id="sh-cart-checkout" style="background:#FBF7F5;color:#1B1520;font-family:'Inter', Arial, sans-serif;padding:80px 112px 72px;display:flex;flex-direction:column;gap:40px">
+<div style="display:flex;flex-direction:column;gap:8px">
+<p style="font-size:24px;font-weight:700;letter-spacing:3px;text-transform:uppercase;color:#E11D48">Xaridor sayti · top.uz</p>
+<h2 style="font-size:56px;font-weight:800;line-height:1.1;letter-spacing:-1px">Savat va rasmiylashtirish</h2>
+</div>
+<div style="display:flex;gap:40px">
+<div style="flex:1;display:flex;flex-direction:column;gap:20px">
+<img loading="lazy" src="img/buyer-02-cart.jpg" alt="Savat: do‘konlar bo‘yicha guruhlangan" style="width:828px;height:518px;object-fit:contain;border-radius:16px;border:1px solid #E7DFDB;box-shadow:0 20px 48px rgba(27,21,32,0.10);background:#FFFFFF">
+<div style="display:flex;flex-direction:column;gap:8px">
+<h3 style="font-size:28px;font-weight:700;line-height:1.2">Savat — /savat</h3>
+<p style="font-size:24px;line-height:1.4;color:#5E5664">Do‘konlar bo‘yicha guruhlangan: har do‘kon alohida buyurtma bo‘ladi. Sotuvdan olingan yoki qoldig‘i yetmagan qator belgilanadi.</p>
+</div>
+</div>
+<div style="flex:1;display:flex;flex-direction:column;gap:20px">
+<img loading="lazy" src="img/buyer-03-checkout.jpg" alt="Buyurtmani rasmiylashtirish sahifasi" style="width:828px;height:518px;object-fit:contain;border-radius:16px;border:1px solid #E7DFDB;box-shadow:0 20px 48px rgba(27,21,32,0.10);background:#FFFFFF">
+<div style="display:flex;flex-direction:column;gap:8px">
+<h3 style="font-size:28px;font-weight:700;line-height:1.2">Rasmiylashtirish</h3>
+<p style="font-size:24px;line-height:1.4;color:#5E5664">Saqlangan manzil, viloyat bo‘yicha har do‘kon yetkazish narxi va muddati, promokod, naqd to‘lov. Narx o‘zgarsa, buyurtma berilmaydi — yangi summa ko‘rsatiladi.</p>
+</div>
+</div>
+</div>
+</section>
+</div></div>
+<div class="frame"><div class="slide"><section id="sh-done" style="background:#FBF7F5;color:#1B1520;font-family:'Inter', Arial, sans-serif;padding:80px 112px 72px;display:flex;flex-direction:column;gap:40px">
+<div style="display:flex;flex-direction:column;gap:8px">
+<p style="font-size:24px;font-weight:700;letter-spacing:3px;text-transform:uppercase;color:#E11D48">Xaridor sayti · top.uz</p>
+<h2 style="font-size:56px;font-weight:800;line-height:1.1;letter-spacing:-1px">Buyurtma qabul qilindi</h2>
+</div>
+<div style="display:flex;gap:56px;align-items:start">
+<img loading="lazy" src="img/buyer-12-checkout-done.jpg" alt="Buyurtma qabul qilindi sahifasi: ikki do‘konga ikki buyurtma" style="width:1160px;height:725px;object-fit:contain;border-radius:16px;border:1px solid #E7DFDB;box-shadow:0 24px 64px rgba(27,21,32,0.12);background:#FFFFFF">
+<div style="flex:1;display:flex;flex-direction:column;gap:22px">
+<h3 style="font-size:30px;font-weight:700">Qanday ishlaydi</h3>
+<p style="font-size:25px;line-height:1.4;color:#463F4C;padding-left:20px;border-left:4px solid #E11D48">Bitta savatdan ikki do‘konga ikki buyurtma: №100014 va №100015, har biri o‘z summasi bilan.</p>
+<p style="font-size:25px;line-height:1.4;color:#463F4C;padding-left:20px;border-left:4px solid #E11D48">Hammasi yoki hech narsa: qoldiq band qilinadi, savat bo‘shaydi. Tarmoq uzilib qayta bosilsa ham ikkinchi buyurtma ochilmaydi.</p>
+<p style="font-size:25px;line-height:1.4;color:#463F4C;padding-left:20px;border-left:4px solid #E11D48">Sotuvchi 24 soatda tasdiqlamasa, buyurtma avtomatik bekor bo‘ladi va qoldiq qaytadi.</p>
+</div>
+</div>
+</section>
+</div></div>
+<div class="frame"><div class="slide"><section id="sh-account" style="background:#FBF7F5;color:#1B1520;font-family:'Inter', Arial, sans-serif;padding:80px 112px 72px;display:flex;flex-direction:column;gap:40px">
+<div style="display:flex;flex-direction:column;gap:8px">
+<p style="font-size:24px;font-weight:700;letter-spacing:3px;text-transform:uppercase;color:#E11D48">Xaridor kabineti · /kabinet</p>
+<h2 style="font-size:56px;font-weight:800;line-height:1.1;letter-spacing:-1px">Profil va buyurtmalarim</h2>
+</div>
+<div style="display:flex;gap:40px">
+<div style="flex:1;display:flex;flex-direction:column;gap:20px">
+<img loading="lazy" src="img/buyer-01-account.jpg" alt="Xaridor kabineti: profil" style="width:828px;height:518px;object-fit:contain;border-radius:16px;border:1px solid #E7DFDB;box-shadow:0 20px 48px rgba(27,21,32,0.10);background:#FFFFFF">
+<div style="display:flex;flex-direction:column;gap:8px">
+<h3 style="font-size:28px;font-weight:700;line-height:1.2">Profil</h3>
+<p style="font-size:24px;line-height:1.4;color:#5E5664">Ism (sharh va chatda shu ko‘rinadi), interfeys tili, bo‘limlarga havolalar. Telefon maskalangan. Akkauntni o‘chirish ham shu yerdan.</p>
+</div>
+</div>
+<div style="flex:1;display:flex;flex-direction:column;gap:20px">
+<img loading="lazy" src="img/buyer-05-orders.jpg" alt="Buyurtmalarim ro‘yxati" style="width:828px;height:518px;object-fit:contain;border-radius:16px;border:1px solid #E7DFDB;box-shadow:0 20px 48px rgba(27,21,32,0.10);background:#FFFFFF">
+<div style="display:flex;flex-direction:column;gap:8px">
+<h3 style="font-size:28px;font-weight:700;line-height:1.2">Buyurtmalarim</h3>
+<p style="font-size:24px;line-height:1.4;color:#5E5664">Holat bo‘yicha filtr: tasdiq kutilmoqda, tasdiqlandi, yo‘lda, yetkazildi, bekor qilindi. Jo‘natilgunga qadar xaridor o‘zi bekor qila oladi.</p>
+</div>
+</div>
+</div>
+</section>
+</div></div>
+<div class="frame"><div class="slide"><section id="sh-order-return" style="background:#FBF7F5;color:#1B1520;font-family:'Inter', Arial, sans-serif;padding:80px 112px 72px;display:flex;flex-direction:column;gap:40px">
+<div style="display:flex;flex-direction:column;gap:8px">
+<p style="font-size:24px;font-weight:700;letter-spacing:3px;text-transform:uppercase;color:#E11D48">Xaridor kabineti · /kabinet</p>
+<h2 style="font-size:56px;font-weight:800;line-height:1.1;letter-spacing:-1px">Buyurtma tafsiloti va qaytarish</h2>
+</div>
+<div style="display:flex;gap:40px">
+<div style="flex:1;display:flex;flex-direction:column;gap:20px">
+<img loading="lazy" src="img/buyer-06-order.jpg" alt="Buyurtma №100001 tafsiloti" style="width:828px;height:518px;object-fit:contain;border-radius:16px;border:1px solid #E7DFDB;box-shadow:0 20px 48px rgba(27,21,32,0.10);background:#FFFFFF">
+<div style="display:flex;flex-direction:column;gap:8px">
+<h3 style="font-size:28px;font-weight:700;line-height:1.2">Buyurtma sahifasi</h3>
+<p style="font-size:24px;line-height:1.4;color:#5E5664">Holatlar tarixi (berildi → tasdiqlandi → jo‘natildi → yetkazildi), mahsulotlar va summalar. Yetkazilgach shu yerda baho qo‘yiladi va qaytarish so‘raladi.</p>
+</div>
+</div>
+<div style="flex:1;display:flex;flex-direction:column;gap:20px">
+<img loading="lazy" src="img/buyer-09-return.jpg" alt="Qaytarish so‘rovi sahifasi" style="width:828px;height:518px;object-fit:contain;border-radius:16px;border:1px solid #E7DFDB;box-shadow:0 20px 48px rgba(27,21,32,0.10);background:#FFFFFF">
+<div style="display:flex;flex-direction:column;gap:8px">
+<h3 style="font-size:28px;font-weight:700;line-height:1.2">Qaytarish so‘rovi</h3>
+<p style="font-size:24px;line-height:1.4;color:#5E5664">Yetkazilgandan 10 kun ichida, qisman ham. Sotuvchi 72 soatda javob bermasa yoki rad etsa — nizo, qarorni Top.uz xodimi chiqaradi.</p>
+</div>
+</div>
+</div>
+</section>
+</div></div>
+<div class="frame"><div class="slide"><section id="sh-wish-addr" style="background:#FBF7F5;color:#1B1520;font-family:'Inter', Arial, sans-serif;padding:80px 112px 72px;display:flex;flex-direction:column;gap:40px">
+<div style="display:flex;flex-direction:column;gap:8px">
+<p style="font-size:24px;font-weight:700;letter-spacing:3px;text-transform:uppercase;color:#E11D48">Xaridor sayti · top.uz</p>
+<h2 style="font-size:56px;font-weight:800;line-height:1.1;letter-spacing:-1px">Sevimlilar va manzillar</h2>
+</div>
+<div style="display:flex;gap:40px">
+<div style="flex:1;display:flex;flex-direction:column;gap:20px">
+<img loading="lazy" src="img/buyer-04-wishlist.jpg" alt="Sevimlilar sahifasi" style="width:828px;height:518px;object-fit:contain;border-radius:16px;border:1px solid #E7DFDB;box-shadow:0 20px 48px rgba(27,21,32,0.10);background:#FFFFFF">
+<div style="display:flex;flex-direction:column;gap:8px">
+<h3 style="font-size:28px;font-weight:700;line-height:1.2">Sevimlilar — /sevimlilar</h3>
+<p style="font-size:24px;line-height:1.4;color:#5E5664">Yurakcha bosilgan mahsulotlar (200 tagacha), joriy narx va chegirma bilan. Sotuvdan olingani ro‘yxatdan yashirinadi, lekin saqlanib qoladi.</p>
+</div>
+</div>
+<div style="flex:1;display:flex;flex-direction:column;gap:20px">
+<img loading="lazy" src="img/buyer-07-addresses.jpg" alt="Saqlangan manzillar" style="width:828px;height:518px;object-fit:contain;border-radius:16px;border:1px solid #E7DFDB;box-shadow:0 20px 48px rgba(27,21,32,0.10);background:#FFFFFF">
+<div style="display:flex;flex-direction:column;gap:8px">
+<h3 style="font-size:28px;font-weight:700;line-height:1.2">Manzillarim</h3>
+<p style="font-size:24px;line-height:1.4;color:#5E5664">10 tagacha manzil, bittasi «Asosiy» — checkout’da avtomatik tanlanadi. Buyurtma manzilning o‘z nusxasini saqlaydi.</p>
+</div>
+</div>
+</div>
+</section>
+</div></div>
+<div class="frame"><div class="slide"><section id="sh-ru" style="background:#FBF7F5;color:#1B1520;font-family:'Inter', Arial, sans-serif;padding:80px 112px 72px;display:flex;flex-direction:column;gap:40px">
+<div style="display:flex;flex-direction:column;gap:8px">
+<p style="font-size:24px;font-weight:700;letter-spacing:3px;text-transform:uppercase;color:#E11D48">Xaridor sayti · top.uz/ru</p>
+<h2 style="font-size:56px;font-weight:800;line-height:1.1;letter-spacing:-1px">Rus tilida</h2>
+</div>
+<div style="display:flex;gap:40px">
+<div style="flex:1;display:flex;flex-direction:column;gap:20px">
+<img loading="lazy" src="img/shop-13-home-ru.jpg" alt="Bosh sahifa rus tilida" style="width:828px;height:518px;object-fit:contain;border-radius:16px;border:1px solid #E7DFDB;box-shadow:0 20px 48px rgba(27,21,32,0.10);background:#FFFFFF">
+<div style="display:flex;flex-direction:column;gap:8px">
+<h3 style="font-size:28px;font-weight:700;line-height:1.2">Bosh sahifa — /ru</h3>
+<p style="font-size:24px;line-height:1.4;color:#5E5664">Butun sayt tarjima qilingan. Banner, e’lon va kategoriyalarning rus matnini admin kiritadi; kiritilmasa o‘zbekchasi chiqadi.</p>
+</div>
+</div>
+<div style="flex:1;display:flex;flex-direction:column;gap:20px">
+<img loading="lazy" src="img/shop-14-product-ru.jpg" alt="Mahsulot sahifasi rus tilida" style="width:828px;height:518px;object-fit:contain;border-radius:16px;border:1px solid #E7DFDB;box-shadow:0 20px 48px rgba(27,21,32,0.10);background:#FFFFFF">
+<div style="display:flex;flex-direction:column;gap:8px">
+<h3 style="font-size:28px;font-weight:700;line-height:1.2">Mahsulot — /ru/mahsulot/id</h3>
+<p style="font-size:24px;line-height:1.4;color:#5E5664">Interfeys, narx formati («сум») va xatolar rus tilida. Har bir sahifa ikki tilda alohida manzilga ega — SEO uchun.</p>
+</div>
+</div>
+</div>
+</section>
+</div></div>
+<div class="frame"><div class="slide"><section id="sh-mobileweb" style="background:#FBF7F5;color:#1B1520;font-family:'Inter', Arial, sans-serif;padding:72px 112px 56px;display:flex;flex-direction:column;gap:32px">
+<div style="display:flex;flex-direction:column;gap:8px">
+<p style="font-size:24px;font-weight:700;letter-spacing:3px;text-transform:uppercase;color:#E11D48">Xaridor sayti · telefon brauzerida</p>
+<h2 style="font-size:56px;font-weight:800;line-height:1.1;letter-spacing:-1px">Sayt telefonda ham to‘liq ishlaydi</h2>
+</div>
+<div style="display:grid;grid-template-columns:1fr 1fr 1fr;gap:48px">
+<div style="display:flex;flex-direction:column;align-items:center;gap:16px">
+<img loading="lazy" src="img/shopm-01-home.jpg" alt="Bosh sahifa telefonda" style="width:280px;height:606px;object-fit:cover;border-radius:28px;border:6px solid #1B1520;box-shadow:0 20px 48px rgba(27,21,32,0.18)">
+<h3 style="font-size:28px;font-weight:700;line-height:1.2;text-align:center">Bosh sahifa</h3>
+<p style="font-size:24px;line-height:1.4;color:#5E5664;text-align:center">Ilova o‘rnatmagan xaridor uchun — bir xil banner va bo‘limlar.</p>
+</div>
+<div style="display:flex;flex-direction:column;align-items:center;gap:16px">
+<img loading="lazy" src="img/shopm-02-product.jpg" alt="Mahsulot sahifasi telefonda" style="width:280px;height:606px;object-fit:cover;border-radius:28px;border:6px solid #1B1520;box-shadow:0 20px 48px rgba(27,21,32,0.18)">
+<h3 style="font-size:28px;font-weight:700;line-height:1.2;text-align:center">Mahsulot</h3>
+<p style="font-size:24px;line-height:1.4;color:#5E5664;text-align:center">Rasm, narx va «Savatga» tugmasi bir qo‘l bilan.</p>
+</div>
+<div style="display:flex;flex-direction:column;align-items:center;gap:16px">
+<img loading="lazy" src="img/shopm-03-live.jpg" alt="Efir sahifasi telefonda" style="width:280px;height:606px;object-fit:cover;border-radius:28px;border:6px solid #1B1520;box-shadow:0 20px 48px rgba(27,21,32,0.18)">
+<h3 style="font-size:28px;font-weight:700;line-height:1.2;text-align:center">Efir</h3>
+<p style="font-size:24px;line-height:1.4;color:#5E5664;text-align:center">Telegram’dan bosilgan havola to‘g‘ri efirga ochiladi.</p>
+</div>
+</div>
+</section>
+</div></div>
+<div class="frame"><div class="slide"><section id="d-app" data-transition="fade" style="background:#17121A;color:#FBF7F5;font-family:'Inter', Arial, sans-serif;padding:128px;display:flex;flex-direction:column;justify-content:center;gap:28px">
+<img loading="lazy" src="img/app-20-live-signed-in.jpg" alt="Ilovada efir ekrani" style="position:absolute;left:1120px;top:120px;width:388px;height:840px;object-fit:cover;border-radius:40px;border:8px solid #2A2230;box-shadow:0 40px 100px rgba(0,0,0,0.5)">
+<img loading="lazy" src="img/app-08-lives.jpg" alt="Ilovada efirlar ro‘yxati" style="position:absolute;left:1440px;top:200px;width:340px;height:736px;object-fit:cover;border-radius:36px;border:8px solid #2A2230;box-shadow:0 40px 100px rgba(0,0,0,0.5)">
+<p style="font-size:160px;font-weight:800;line-height:1;color:#E11D48;width:760px">02</p>
+<h1 style="font-size:88px;font-weight:800;line-height:1.05;letter-spacing:-2px;width:860px">Mobil ilova</h1>
+<p style="font-size:32px;line-height:1.4;color:#CFC3CA;width:860px">Flutter — Android va iOS uchun bitta kod. Xaridor ilovasi va sotuvchining efir studiyasi bir ilovada. Katalog va efirlarni kirmasdan ham ko‘rish mumkin.</p>
+</section>
+</div></div>
+<div class="frame"><div class="slide"><section id="ap-login" style="background:#FBF7F5;color:#1B1520;font-family:'Inter', Arial, sans-serif;padding:72px 112px 56px;display:flex;flex-direction:column;gap:32px">
+<div style="display:flex;flex-direction:column;gap:8px">
+<p style="font-size:24px;font-weight:700;letter-spacing:3px;text-transform:uppercase;color:#E11D48">Mobil ilova · xaridor</p>
+<h2 style="font-size:56px;font-weight:800;line-height:1.1;letter-spacing:-1px">Kirish va bosh ekran</h2>
+</div>
+<div style="display:grid;grid-template-columns:1fr 1fr 1fr;gap:48px">
+<div style="display:flex;flex-direction:column;align-items:center;gap:16px">
+<img loading="lazy" src="img/app-01-login.jpg" alt="Ilovada kirish: telefon raqam" style="width:280px;height:606px;object-fit:cover;border-radius:28px;border:6px solid #1B1520;box-shadow:0 20px 48px rgba(27,21,32,0.18)">
+<h3 style="font-size:28px;font-weight:700;line-height:1.2;text-align:center">Telefon raqam</h3>
+<p style="font-size:24px;line-height:1.4;color:#5E5664;text-align:center">Parolsiz: raqam kiritiladi, SMS kod keladi.</p>
+</div>
+<div style="display:flex;flex-direction:column;align-items:center;gap:16px">
+<img loading="lazy" src="img/app-02-otp.jpg" alt="SMS kod ekrani" style="width:280px;height:606px;object-fit:cover;border-radius:28px;border:6px solid #1B1520;box-shadow:0 20px 48px rgba(27,21,32,0.18)">
+<h3 style="font-size:28px;font-weight:700;line-height:1.2;text-align:center">SMS kod</h3>
+<p style="font-size:24px;line-height:1.4;color:#5E5664;text-align:center">Test rejimida kod o‘zi yoziladi; real SMS — provayder ulanganda.</p>
+</div>
+<div style="display:flex;flex-direction:column;align-items:center;gap:16px">
+<img loading="lazy" src="img/app-03-home.jpg" alt="Ilova bosh ekrani" style="width:280px;height:606px;object-fit:cover;border-radius:28px;border:6px solid #1B1520;box-shadow:0 20px 48px rgba(27,21,32,0.18)">
+<h3 style="font-size:28px;font-weight:700;line-height:1.2;text-align:center">Bosh ekran</h3>
+<p style="font-size:24px;line-height:1.4;color:#5E5664;text-align:center">Bugungi Top Soat dasturi, jonli efirlar, qidiruv. 5 ta tab pastda.</p>
+</div>
+</div>
+</section>
+</div></div>
+<div class="frame"><div class="slide"><section id="ap-product" style="background:#FBF7F5;color:#1B1520;font-family:'Inter', Arial, sans-serif;padding:72px 112px 56px;display:flex;flex-direction:column;gap:32px">
+<div style="display:flex;flex-direction:column;gap:8px">
+<p style="font-size:24px;font-weight:700;letter-spacing:3px;text-transform:uppercase;color:#E11D48">Mobil ilova · xaridor</p>
+<h2 style="font-size:56px;font-weight:800;line-height:1.1;letter-spacing:-1px">Mahsulot, sharhlar, do‘kon</h2>
+</div>
+<div style="display:grid;grid-template-columns:1fr 1fr 1fr;gap:48px">
+<div style="display:flex;flex-direction:column;align-items:center;gap:16px">
+<img loading="lazy" src="img/app-05-product.jpg" alt="Ilovada mahsulot sahifasi" style="width:280px;height:606px;object-fit:cover;border-radius:28px;border:6px solid #1B1520;box-shadow:0 20px 48px rgba(27,21,32,0.18)">
+<h3 style="font-size:28px;font-weight:700;line-height:1.2;text-align:center">Mahsulot</h3>
+<p style="font-size:24px;line-height:1.4;color:#5E5664;text-align:center">Variant, chegirma foizi, reyting; savat tugmasi doim pastda.</p>
+</div>
+<div style="display:flex;flex-direction:column;align-items:center;gap:16px">
+<img loading="lazy" src="img/app-06-reviews.jpg" alt="Ilovada sharhlar" style="width:280px;height:606px;object-fit:cover;border-radius:28px;border:6px solid #1B1520;box-shadow:0 20px 48px rgba(27,21,32,0.18)">
+<h3 style="font-size:28px;font-weight:700;line-height:1.2;text-align:center">Sharhlar</h3>
+<p style="font-size:24px;line-height:1.4;color:#5E5664;text-align:center">Ism qisqartirilgan («Dilnoza R.»), telefon hech qachon ko‘rinmaydi.</p>
+</div>
+<div style="display:flex;flex-direction:column;align-items:center;gap:16px">
+<img loading="lazy" src="img/app-07-store.jpg" alt="Ilovada do‘kon sahifasi" style="width:280px;height:606px;object-fit:cover;border-radius:28px;border:6px solid #1B1520;box-shadow:0 20px 48px rgba(27,21,32,0.18)">
+<h3 style="font-size:28px;font-weight:700;line-height:1.2;text-align:center">Do‘kon</h3>
+<p style="font-size:24px;line-height:1.4;color:#5E5664;text-align:center">«Obuna bo‘lish» va do‘konning barcha mahsulotlari.</p>
+</div>
+</div>
+</section>
+</div></div>
+<div class="frame"><div class="slide"><section id="ap-live" style="background:#FBF7F5;color:#1B1520;font-family:'Inter', Arial, sans-serif;padding:72px 112px 56px;display:flex;flex-direction:column;gap:32px">
+<div style="display:flex;flex-direction:column;gap:8px">
+<p style="font-size:24px;font-weight:700;letter-spacing:3px;text-transform:uppercase;color:#E11D48">Mobil ilova · xaridor</p>
+<h2 style="font-size:56px;font-weight:800;line-height:1.1;letter-spacing:-1px">Efirlar, Top Soat va efirdan xarid</h2>
+</div>
+<div style="display:grid;grid-template-columns:1fr 1fr 1fr;gap:48px">
+<div style="display:flex;flex-direction:column;align-items:center;gap:16px">
+<img loading="lazy" src="img/app-08-lives.jpg" alt="Ilovada efirlar ro‘yxati" style="width:280px;height:606px;object-fit:cover;border-radius:28px;border:6px solid #1B1520;box-shadow:0 20px 48px rgba(27,21,32,0.18)">
+<h3 style="font-size:28px;font-weight:700;line-height:1.2;text-align:center">Live tabi</h3>
+<p style="font-size:24px;line-height:1.4;color:#5E5664;text-align:center">Hozir efirda va tez orada boshlanadiganlar.</p>
+</div>
+<div style="display:flex;flex-direction:column;align-items:center;gap:16px">
+<img loading="lazy" src="img/app-09-top-hour.jpg" alt="Top Soat afishasi ilovada" style="width:280px;height:606px;object-fit:cover;border-radius:28px;border:6px solid #1B1520;box-shadow:0 20px 48px rgba(27,21,32,0.18)">
+<h3 style="font-size:28px;font-weight:700;line-height:1.2;text-align:center">Top Soat afishasi</h3>
+<p style="font-size:24px;line-height:1.4;color:#5E5664;text-align:center">Slotlar 20:00–21:30, 21:30 — «oltin» chegirma.</p>
+</div>
+<div style="display:flex;flex-direction:column;align-items:center;gap:16px">
+<img loading="lazy" src="img/app-20-live-signed-in.jpg" alt="Ilovada jonli efir: pin va flash-chegirma" style="width:280px;height:606px;object-fit:cover;border-radius:28px;border:6px solid #1B1520;box-shadow:0 20px 48px rgba(27,21,32,0.18)">
+<h3 style="font-size:28px;font-weight:700;line-height:1.2;text-align:center">Efir ichida</h3>
+<p style="font-size:24px;line-height:1.4;color:#5E5664;text-align:center">Flash-chegirma −35%, «Qoldi: 20» va taymer, «Sotib olish».</p>
+</div>
+</div>
+</section>
+</div></div>
+<div class="frame"><div class="slide"><section id="ap-orders" style="background:#FBF7F5;color:#1B1520;font-family:'Inter', Arial, sans-serif;padding:72px 112px 56px;display:flex;flex-direction:column;gap:32px">
+<div style="display:flex;flex-direction:column;gap:8px">
+<p style="font-size:24px;font-weight:700;letter-spacing:3px;text-transform:uppercase;color:#E11D48">Mobil ilova · xaridor</p>
+<h2 style="font-size:56px;font-weight:800;line-height:1.1;letter-spacing:-1px">Buyurtmalar va qaytarish</h2>
+</div>
+<div style="display:grid;grid-template-columns:1fr 1fr 1fr;gap:48px">
+<div style="display:flex;flex-direction:column;align-items:center;gap:16px">
+<img loading="lazy" src="img/app-14-orders.jpg" alt="Ilovada buyurtmalar ro‘yxati" style="width:280px;height:606px;object-fit:cover;border-radius:28px;border:6px solid #1B1520;box-shadow:0 20px 48px rgba(27,21,32,0.18)">
+<h3 style="font-size:28px;font-weight:700;line-height:1.2;text-align:center">Buyurtmalar</h3>
+<p style="font-size:24px;line-height:1.4;color:#5E5664;text-align:center">Har birining holati rangli belgi bilan.</p>
+</div>
+<div style="display:flex;flex-direction:column;align-items:center;gap:16px">
+<img loading="lazy" src="img/app-15-order.jpg" alt="Ilovada buyurtma tafsiloti" style="width:280px;height:606px;object-fit:cover;border-radius:28px;border:6px solid #1B1520;box-shadow:0 20px 48px rgba(27,21,32,0.18)">
+<h3 style="font-size:28px;font-weight:700;line-height:1.2;text-align:center">Buyurtma</h3>
+<p style="font-size:24px;line-height:1.4;color:#5E5664;text-align:center">Baho, yetkazish manzili, qaytarish muddati.</p>
+</div>
+<div style="display:flex;flex-direction:column;align-items:center;gap:16px">
+<img loading="lazy" src="img/app-21-return.jpg" alt="Ilovada qaytarish so‘rovi" style="width:280px;height:606px;object-fit:cover;border-radius:28px;border:6px solid #1B1520;box-shadow:0 20px 48px rgba(27,21,32,0.18)">
+<h3 style="font-size:28px;font-weight:700;line-height:1.2;text-align:center">Qaytarish</h3>
+<p style="font-size:24px;line-height:1.4;color:#5E5664;text-align:center">5 tagacha foto-dalil, sotuvchi javob muddati.</p>
+</div>
+</div>
+</section>
+</div></div>
+<div class="frame"><div class="slide"><section id="ap-profile" style="background:#FBF7F5;color:#1B1520;font-family:'Inter', Arial, sans-serif;padding:72px 112px 56px;display:flex;flex-direction:column;gap:32px">
+<div style="display:flex;flex-direction:column;gap:8px">
+<p style="font-size:24px;font-weight:700;letter-spacing:3px;text-transform:uppercase;color:#E11D48">Mobil ilova · xaridor</p>
+<h2 style="font-size:56px;font-weight:800;line-height:1.1;letter-spacing:-1px">Sevimlilar, manzillar, profil</h2>
+</div>
+<div style="display:grid;grid-template-columns:1fr 1fr 1fr;gap:48px">
+<div style="display:flex;flex-direction:column;align-items:center;gap:16px">
+<img loading="lazy" src="img/app-16-wishlist.jpg" alt="Ilovada sevimlilar" style="width:280px;height:606px;object-fit:cover;border-radius:28px;border:6px solid #1B1520;box-shadow:0 20px 48px rgba(27,21,32,0.18)">
+<h3 style="font-size:28px;font-weight:700;line-height:1.2;text-align:center">Sevimlilar</h3>
+<p style="font-size:24px;line-height:1.4;color:#5E5664;text-align:center">Sayt bilan bir ro‘yxat — akkauntda saqlanadi.</p>
+</div>
+<div style="display:flex;flex-direction:column;align-items:center;gap:16px">
+<img loading="lazy" src="img/app-18-addresses.jpg" alt="Ilovada manzillar" style="width:280px;height:606px;object-fit:cover;border-radius:28px;border:6px solid #1B1520;box-shadow:0 20px 48px rgba(27,21,32,0.18)">
+<h3 style="font-size:28px;font-weight:700;line-height:1.2;text-align:center">Manzillarim</h3>
+<p style="font-size:24px;line-height:1.4;color:#5E5664;text-align:center">Asosiy manzil checkout’da o‘zi to‘ldiriladi.</p>
+</div>
+<div style="display:flex;flex-direction:column;align-items:center;gap:16px">
+<img loading="lazy" src="img/app-17-profile.jpg" alt="Ilovada profil" style="width:280px;height:606px;object-fit:cover;border-radius:28px;border:6px solid #1B1520;box-shadow:0 20px 48px rgba(27,21,32,0.18)">
+<h3 style="font-size:28px;font-weight:700;line-height:1.2;text-align:center">Profil</h3>
+<p style="font-size:24px;line-height:1.4;color:#5E5664;text-align:center">Til (uz/ru/en), sotuvchi bo‘lish, akkauntni o‘chirish.</p>
+</div>
+</div>
+</section>
+</div></div>
+<div class="frame"><div class="slide"><section id="ap-studio" style="background:#FBF7F5;color:#1B1520;font-family:'Inter', Arial, sans-serif;padding:72px 112px 56px;display:flex;flex-direction:column;gap:32px">
+<div style="display:flex;flex-direction:column;gap:8px">
+<p style="font-size:24px;font-weight:700;letter-spacing:3px;text-transform:uppercase;color:#E11D48">Mobil ilova · sotuvchi</p>
+<h2 style="font-size:56px;font-weight:800;line-height:1.1;letter-spacing:-1px">Efir studiyasi — telefondan efirga</h2>
+</div>
+<div style="display:grid;grid-template-columns:1fr 1fr 1fr;gap:48px">
+<div style="display:flex;flex-direction:column;align-items:center;gap:16px">
+<img loading="lazy" src="img/app-23-studio.jpg" alt="Efir studiyasi: navbatdagi efirlar" style="width:280px;height:606px;object-fit:cover;border-radius:28px;border:6px solid #1B1520;box-shadow:0 20px 48px rgba(27,21,32,0.18)">
+<h3 style="font-size:28px;font-weight:700;line-height:1.2;text-align:center">Navbatdagi efirlar</h3>
+<p style="font-size:24px;line-height:1.4;color:#5E5664;text-align:center">Profil → Efir studiyasi (faqat sotuvchiga).</p>
+</div>
+<div style="display:flex;flex-direction:column;align-items:center;gap:16px">
+<img loading="lazy" src="img/app-24-studio-new.jpg" alt="Yangi efir yaratish" style="width:280px;height:606px;object-fit:cover;border-radius:28px;border:6px solid #1B1520;box-shadow:0 20px 48px rgba(27,21,32,0.18)">
+<h3 style="font-size:28px;font-weight:700;line-height:1.2;text-align:center">Yangi efir</h3>
+<p style="font-size:24px;line-height:1.4;color:#5E5664;text-align:center">Nomi, hozir yoki keyinroq, efirdagi mahsulotlar.</p>
+</div>
+<div style="display:flex;flex-direction:column;align-items:center;gap:16px">
+<img loading="lazy" src="img/app-25-studio-stream.jpg" alt="Efir boshqaruvi ekrani" style="width:280px;height:606px;object-fit:cover;border-radius:28px;border:6px solid #1B1520;box-shadow:0 20px 48px rgba(27,21,32,0.18)">
+<h3 style="font-size:28px;font-weight:700;line-height:1.2;text-align:center">Studiya</h3>
+<p style="font-size:24px;line-height:1.4;color:#5E5664;text-align:center">Kamera RTMPS orqali; brauzerda — faqat boshqaruv.</p>
+</div>
+</div>
+</section>
+</div></div>
+<div class="frame"><div class="slide"><section id="d-seller" data-transition="fade" style="background:#17121A;color:#FBF7F5;font-family:'Inter', Arial, sans-serif;padding:128px;display:flex;flex-direction:column;justify-content:center;gap:28px">
+<img loading="lazy" src="img/seller-01-home.jpg" alt="Sotuvchi kabineti bosh sahifasi" style="position:absolute;left:1000px;top:250px;width:832px;height:520px;object-fit:cover;border-radius:20px;box-shadow:0 40px 100px rgba(0,0,0,0.5)">
+<p style="font-size:160px;font-weight:800;line-height:1;color:#E11D48;width:760px">03</p>
+<h1 style="font-size:88px;font-weight:800;line-height:1.05;letter-spacing:-2px;width:780px">Sotuvchi kabineti</h1>
+<p style="font-size:32px;line-height:1.4;color:#CFC3CA;width:760px">top.uz/seller — do‘kon egasi uchun: anketadan tortib mahsulot, buyurtma, efir, promokod va pulgacha. Telefonda ham ishlaydi.</p>
+</section>
+</div></div>
+<div class="frame"><div class="slide"><section id="se-landing" style="background:#FBF7F5;color:#1B1520;font-family:'Inter', Arial, sans-serif;padding:80px 112px 72px;display:flex;flex-direction:column;gap:40px">
+<div style="display:flex;flex-direction:column;gap:8px">
+<p style="font-size:24px;font-weight:700;letter-spacing:3px;text-transform:uppercase;color:#E11D48">Sotuvchi · /sotuvchilar</p>
+<h2 style="font-size:56px;font-weight:800;line-height:1.1;letter-spacing:-1px">Sotuvchilar sayti</h2>
+</div>
+<div style="display:flex;gap:56px;align-items:start">
+<img loading="lazy" src="img/shop-11-sellers-landing.jpg" alt="Sotuvchilar uchun landing sahifa" style="width:1160px;height:725px;object-fit:contain;border-radius:16px;border:1px solid #E7DFDB;box-shadow:0 24px 64px rgba(27,21,32,0.12);background:#FFFFFF">
+<div style="flex:1;display:flex;flex-direction:column;gap:22px">
+<h3 style="font-size:30px;font-weight:700">Qanday ishlaydi</h3>
+<p style="font-size:25px;line-height:1.4;color:#463F4C;padding-left:20px;border-left:4px solid #E11D48">Bo‘lajak sotuvchilar uchun ommaviy sahifa: Top.uz’da sotish nima beradi, qanday boshlanadi.</p>
+<p style="font-size:25px;line-height:1.4;color:#463F4C;padding-left:20px;border-left:4px solid #E11D48">Alohida domen bo‘lishi mumkin (masalan seller.top.uz) — bosh sahifasi shu sahifa bo‘ladi.</p>
+<p style="font-size:25px;line-height:1.4;color:#463F4C;padding-left:20px;border-left:4px solid #E11D48">«Sotuvchi bo‘lish» → SMS bilan kirish → anketa.</p>
+</div>
+</div>
+</section>
+</div></div>
+<div class="frame"><div class="slide"><section id="se-apply" style="background:#FBF7F5;color:#1B1520;font-family:'Inter', Arial, sans-serif;padding:80px 112px 72px;display:flex;flex-direction:column;gap:40px">
+<div style="display:flex;flex-direction:column;gap:8px">
+<p style="font-size:24px;font-weight:700;letter-spacing:3px;text-transform:uppercase;color:#E11D48">Sotuvchi kabineti · /seller/apply</p>
+<h2 style="font-size:56px;font-weight:800;line-height:1.1;letter-spacing:-1px">Sotuvchi anketasi — 6 qadam</h2>
+</div>
+<div style="display:flex;gap:56px;align-items:start">
+<img loading="lazy" src="img/seller-00-apply.jpg" alt="Sotuvchi anketasi: biznes shakli" style="width:1160px;height:725px;object-fit:contain;border-radius:16px;border:1px solid #E7DFDB;box-shadow:0 24px 64px rgba(27,21,32,0.12);background:#FFFFFF">
+<div style="flex:1;display:flex;flex-direction:column;gap:22px">
+<h3 style="font-size:30px;font-weight:700">Qanday ishlaydi</h3>
+<p style="font-size:25px;line-height:1.4;color:#463F4C;padding-left:20px;border-left:4px solid #E11D48">Biznes shakli → shaxsiy ma’lumot → rekvizitlar va hujjatlar → do‘kon → hisob raqami → shartnoma.</p>
+<p style="font-size:25px;line-height:1.4;color:#463F4C;padding-left:20px;border-left:4px solid #E11D48">Har qadam saqlanadi — keyinroq davom ettirish mumkin.</p>
+<p style="font-size:25px;line-height:1.4;color:#463F4C;padding-left:20px;border-left:4px solid #E11D48">STIR, pasport va hujjatlar shifrlangan holda saqlanadi; PDF ichidagi skript rad etiladi.</p>
+<p style="font-size:25px;line-height:1.4;color:#463F4C;padding-left:20px;border-left:4px solid #E11D48">Yuborilgach moderator tekshiradi; rad etsa sababi ko‘rinadi.</p>
+</div>
+</div>
+</section>
+</div></div>
+<div class="frame"><div class="slide"><section id="se-home" style="background:#FBF7F5;color:#1B1520;font-family:'Inter', Arial, sans-serif;padding:80px 112px 72px;display:flex;flex-direction:column;gap:40px">
+<div style="display:flex;flex-direction:column;gap:8px">
+<p style="font-size:24px;font-weight:700;letter-spacing:3px;text-transform:uppercase;color:#E11D48">Sotuvchi kabineti · /seller</p>
+<h2 style="font-size:56px;font-weight:800;line-height:1.1;letter-spacing:-1px">Bosh sahifa</h2>
+</div>
+<div style="display:flex;gap:56px;align-items:start">
+<img loading="lazy" src="img/seller-01-home.jpg" alt="Sotuvchi bosh sahifasi: oxirgi 30 kun" style="width:1160px;height:725px;object-fit:contain;border-radius:16px;border:1px solid #E7DFDB;box-shadow:0 24px 64px rgba(27,21,32,0.12);background:#FFFFFF">
+<div style="flex:1;display:flex;flex-direction:column;gap:22px">
+<h3 style="font-size:30px;font-weight:700">Qanday ishlaydi</h3>
+<p style="font-size:25px;line-height:1.4;color:#463F4C;padding-left:20px;border-left:4px solid #E11D48">Oxirgi 30 kun: buyurtmalar, yetkazilganlar, sof tushum va platforma komissiyasi.</p>
+<p style="font-size:25px;line-height:1.4;color:#463F4C;padding-left:20px;border-left:4px solid #E11D48">Kunlik tushum grafigi — batafsili «Savdo hisoboti»da.</p>
+<p style="font-size:25px;line-height:1.4;color:#463F4C;padding-left:20px;border-left:4px solid #E11D48">Tezkor amallar: yangi mahsulot, buyurtmalar, jonli efir, hisob-kitob.</p>
+</div>
+</div>
+</section>
+</div></div>
+<div class="frame"><div class="slide"><section id="se-products" style="background:#FBF7F5;color:#1B1520;font-family:'Inter', Arial, sans-serif;padding:80px 112px 72px;display:flex;flex-direction:column;gap:40px">
+<div style="display:flex;flex-direction:column;gap:8px">
+<p style="font-size:24px;font-weight:700;letter-spacing:3px;text-transform:uppercase;color:#E11D48">Sotuvchi kabineti · /seller/products</p>
+<h2 style="font-size:56px;font-weight:800;line-height:1.1;letter-spacing:-1px">Mahsulotlar</h2>
+</div>
+<div style="display:flex;gap:40px">
+<div style="flex:1;display:flex;flex-direction:column;gap:20px">
+<img loading="lazy" src="img/seller-02-products.jpg" alt="Sotuvchi mahsulotlari ro‘yxati" style="width:828px;height:518px;object-fit:contain;border-radius:16px;border:1px solid #E7DFDB;box-shadow:0 20px 48px rgba(27,21,32,0.10);background:#FFFFFF">
+<div style="display:flex;flex-direction:column;gap:8px">
+<h3 style="font-size:28px;font-weight:700;line-height:1.2">Ro‘yxat</h3>
+<p style="font-size:24px;line-height:1.4;color:#5E5664">Holat bo‘yicha tablar: qoralama, tekshiruvda, sotuvda, yashirilgan, rad etilgan, arxiv. Har qatorda narx va qoldiq.</p>
+</div>
+</div>
+<div style="flex:1;display:flex;flex-direction:column;gap:20px">
+<img loading="lazy" src="img/seller-03-product.jpg" alt="Sotuvchi mahsulot sahifasi" style="width:828px;height:518px;object-fit:contain;border-radius:16px;border:1px solid #E7DFDB;box-shadow:0 20px 48px rgba(27,21,32,0.10);background:#FFFFFF">
+<div style="display:flex;flex-direction:column;gap:8px">
+<h3 style="font-size:28px;font-weight:700;line-height:1.2">Mahsulot</h3>
+<p style="font-size:24px;line-height:1.4;color:#5E5664">Sotuvdagi mahsulotning tavsifi qulflangan: o‘zgartirish uchun qoralamaga qaytariladi va qayta tekshiriladi. Narx va qoldiq istalgan vaqtda.</p>
+</div>
+</div>
+</div>
+</section>
+</div></div>
+<div class="frame"><div class="slide"><section id="se-new" style="background:#FBF7F5;color:#1B1520;font-family:'Inter', Arial, sans-serif;padding:80px 112px 72px;display:flex;flex-direction:column;gap:40px">
+<div style="display:flex;flex-direction:column;gap:8px">
+<p style="font-size:24px;font-weight:700;letter-spacing:3px;text-transform:uppercase;color:#E11D48">Sotuvchi kabineti · /seller/products/new</p>
+<h2 style="font-size:56px;font-weight:800;line-height:1.1;letter-spacing:-1px">Yangi mahsulot qo‘shish</h2>
+</div>
+<div style="display:flex;gap:56px;align-items:start">
+<img loading="lazy" src="img/seller-04-product-new.jpg" alt="Yangi mahsulot formasi" style="width:1160px;height:725px;object-fit:contain;border-radius:16px;border:1px solid #E7DFDB;box-shadow:0 24px 64px rgba(27,21,32,0.12);background:#FFFFFF">
+<div style="flex:1;display:flex;flex-direction:column;gap:22px">
+<h3 style="font-size:30px;font-weight:700">Qanday ishlaydi</h3>
+<p style="font-size:25px;line-height:1.4;color:#463F4C;padding-left:20px;border-left:4px solid #E11D48">Kategoriya, nom, tavsif; MXIK kodi kategoriyadan olinadi (soliq uchun har sotuvda saqlanadi).</p>
+<p style="font-size:25px;line-height:1.4;color:#463F4C;padding-left:20px;border-left:4px solid #E11D48">Variantlar: SKU, rang, o‘lcham, narx, eski narx, boshlang‘ich qoldiq.</p>
+<p style="font-size:25px;line-height:1.4;color:#463F4C;padding-left:20px;border-left:4px solid #E11D48">Rasmlar (10 tagacha) WebP’ga qayta kodlanadi, GPS va EXIF o‘chiriladi.</p>
+<p style="font-size:25px;line-height:1.4;color:#463F4C;padding-left:20px;border-left:4px solid #E11D48">«Tekshiruvga yuborish» → moderator ma’qullagach sotuvda.</p>
+</div>
+</div>
+</section>
+</div></div>
+<div class="frame"><div class="slide"><section id="se-orders" style="background:#FBF7F5;color:#1B1520;font-family:'Inter', Arial, sans-serif;padding:80px 112px 72px;display:flex;flex-direction:column;gap:40px">
+<div style="display:flex;flex-direction:column;gap:8px">
+<p style="font-size:24px;font-weight:700;letter-spacing:3px;text-transform:uppercase;color:#E11D48">Sotuvchi kabineti · /seller/orders</p>
+<h2 style="font-size:56px;font-weight:800;line-height:1.1;letter-spacing:-1px">Buyurtmalar</h2>
+</div>
+<div style="display:flex;gap:40px">
+<div style="flex:1;display:flex;flex-direction:column;gap:20px">
+<img loading="lazy" src="img/seller-05-orders.jpg" alt="Sotuvchi buyurtmalari ro‘yxati" style="width:828px;height:518px;object-fit:contain;border-radius:16px;border:1px solid #E7DFDB;box-shadow:0 20px 48px rgba(27,21,32,0.10);background:#FFFFFF">
+<div style="display:flex;flex-direction:column;gap:8px">
+<h3 style="font-size:28px;font-weight:700;line-height:1.2">Ro‘yxat</h3>
+<p style="font-size:24px;line-height:1.4;color:#5E5664">Yangi, tasdiqlangan, yo‘lda, yetkazilgan, bekor qilingan. Faqat o‘z do‘konining buyurtmalari — boshqasiniki ochilmaydi.</p>
+</div>
+</div>
+<div style="flex:1;display:flex;flex-direction:column;gap:20px">
+<img loading="lazy" src="img/seller-06-order.jpg" alt="Sotuvchi buyurtma tafsiloti" style="width:828px;height:518px;object-fit:contain;border-radius:16px;border:1px solid #E7DFDB;box-shadow:0 20px 48px rgba(27,21,32,0.10);background:#FFFFFF">
+<div style="display:flex;flex-direction:column;gap:8px">
+<h3 style="font-size:28px;font-weight:700;line-height:1.2">Buyurtma</h3>
+<p style="font-size:24px;line-height:1.4;color:#5E5664">Qabul qiluvchi, manzil, summa va platforma komissiyasi. Tugmalar ketma-ket: tasdiqlash → jo‘natish → yetkazildi; qadam tashlab bo‘lmaydi.</p>
+</div>
+</div>
+</div>
+</section>
+</div></div>
+<div class="frame"><div class="slide"><section id="se-live" style="background:#FBF7F5;color:#1B1520;font-family:'Inter', Arial, sans-serif;padding:80px 112px 72px;display:flex;flex-direction:column;gap:40px">
+<div style="display:flex;flex-direction:column;gap:8px">
+<p style="font-size:24px;font-weight:700;letter-spacing:3px;text-transform:uppercase;color:#E11D48">Sotuvchi kabineti · /seller/live</p>
+<h2 style="font-size:56px;font-weight:800;line-height:1.1;letter-spacing:-1px">Jonli efirlar va Top Soat broni</h2>
+</div>
+<div style="display:flex;gap:56px;align-items:start">
+<img loading="lazy" src="img/seller-07-live.jpg" alt="Sotuvchi efirlar sahifasi: Top Soat jadvali" style="width:1160px;height:725px;object-fit:contain;border-radius:16px;border:1px solid #E7DFDB;box-shadow:0 24px 64px rgba(27,21,32,0.12);background:#FFFFFF">
+<div style="flex:1;display:flex;flex-direction:column;gap:22px">
+<h3 style="font-size:30px;font-weight:700">Qanday ishlaydi</h3>
+<p style="font-size:25px;line-height:1.4;color:#463F4C;padding-left:20px;border-left:4px solid #E11D48">Top Soat jadvali: 30 daqiqalik slot, har birida 4 do‘kon, bir kechada do‘konga bitta joy.</p>
+<p style="font-size:25px;line-height:1.4;color:#463F4C;padding-left:20px;border-left:4px solid #E11D48">Band qilingan efir aynan slot vaqtida boshlanadi; studiya 30 daqiqa oldin ochiladi.</p>
+<p style="font-size:25px;line-height:1.4;color:#463F4C;padding-left:20px;border-left:4px solid #E11D48">Pastda yangi efir: nom, tavsif, vaqt (30 kungacha oldin), mahsulotlar.</p>
+</div>
+</div>
+</section>
+</div></div>
+<div class="frame"><div class="slide"><section id="se-studio" style="background:#FBF7F5;color:#1B1520;font-family:'Inter', Arial, sans-serif;padding:80px 112px 72px;display:flex;flex-direction:column;gap:40px">
+<div style="display:flex;flex-direction:column;gap:8px">
+<p style="font-size:24px;font-weight:700;letter-spacing:3px;text-transform:uppercase;color:#E11D48">Sotuvchi kabineti · /seller/live/id</p>
+<h2 style="font-size:56px;font-weight:800;line-height:1.1;letter-spacing:-1px">Efirni boshqarish</h2>
+</div>
+<div style="display:flex;gap:56px;align-items:start">
+<img loading="lazy" src="img/seller-08-live-studio.jpg" alt="Efir boshqaruvi: efirda, natijalar" style="width:1160px;height:725px;object-fit:contain;border-radius:16px;border:1px solid #E7DFDB;box-shadow:0 24px 64px rgba(27,21,32,0.12);background:#FFFFFF">
+<div style="flex:1;display:flex;flex-direction:column;gap:22px">
+<h3 style="font-size:30px;font-weight:700">Qanday ishlaydi</h3>
+<p style="font-size:25px;line-height:1.4;color:#463F4C;padding-left:20px;border-left:4px solid #E11D48">«Efirda» holati faqat video provayder tasdiqlaganda yonadi — soxta efir bo‘lmaydi.</p>
+<p style="font-size:25px;line-height:1.4;color:#463F4C;padding-left:20px;border-left:4px solid #E11D48">2 soat chegarasi: qancha qolgani yoziladi, keyin worker efirni o‘zi tugatadi.</p>
+<p style="font-size:25px;line-height:1.4;color:#463F4C;padding-left:20px;border-left:4px solid #E11D48">Pin, efir narxi (−50% gacha), flash-chegirma, chatni moderatsiya qilish.</p>
+<p style="font-size:25px;line-height:1.4;color:#463F4C;padding-left:20px;border-left:4px solid #E11D48">Efir natijasi: buyurtmalar, sotilgan dona, summa, eng ko‘p tomoshabin.</p>
+</div>
+</div>
+</section>
+</div></div>
+<div class="frame"><div class="slide"><section id="se-promo-delivery" style="background:#FBF7F5;color:#1B1520;font-family:'Inter', Arial, sans-serif;padding:80px 112px 72px;display:flex;flex-direction:column;gap:40px">
+<div style="display:flex;flex-direction:column;gap:8px">
+<p style="font-size:24px;font-weight:700;letter-spacing:3px;text-transform:uppercase;color:#E11D48">Sotuvchi kabineti</p>
+<h2 style="font-size:56px;font-weight:800;line-height:1.1;letter-spacing:-1px">Promokodlar va yetkazish tariflari</h2>
+</div>
+<div style="display:flex;gap:40px">
+<div style="flex:1;display:flex;flex-direction:column;gap:20px">
+<img loading="lazy" src="img/seller-09-coupons.jpg" alt="Do‘kon promokodlari" style="width:828px;height:518px;object-fit:contain;border-radius:16px;border:1px solid #E7DFDB;box-shadow:0 20px 48px rgba(27,21,32,0.10);background:#FFFFFF">
+<div style="display:flex;flex-direction:column;gap:8px">
+<h3 style="font-size:28px;font-weight:700;line-height:1.2">Promokodlar</h3>
+<p style="font-size:24px;line-height:1.4;color:#5E5664">Foiz yoki summa, minimal buyurtma, muddat, jami va har xaridorga limit. Chegirmani do‘kon beradi, komissiya to‘langan summadan olinadi.</p>
+</div>
+</div>
+<div style="flex:1;display:flex;flex-direction:column;gap:20px">
+<img loading="lazy" src="img/seller-10-delivery.jpg" alt="Yetkazib berish tariflari jadvali" style="width:828px;height:518px;object-fit:contain;border-radius:16px;border:1px solid #E7DFDB;box-shadow:0 20px 48px rgba(27,21,32,0.10);background:#FFFFFF">
+<div style="display:flex;flex-direction:column;gap:8px">
+<h3 style="font-size:28px;font-weight:700;line-height:1.2">Yetkazib berish</h3>
+<p style="font-size:24px;line-height:1.4;color:#5E5664">Har viloyatga narx va muddat, «X so‘mdan bepul». Belgilanmagan viloyatga yetkazmaydi. Top.uz chegarasidan oshib bo‘lmaydi.</p>
+</div>
+</div>
+</div>
+</section>
+</div></div>
+<div class="frame"><div class="slide"><section id="se-reviews-returns" style="background:#FBF7F5;color:#1B1520;font-family:'Inter', Arial, sans-serif;padding:80px 112px 72px;display:flex;flex-direction:column;gap:40px">
+<div style="display:flex;flex-direction:column;gap:8px">
+<p style="font-size:24px;font-weight:700;letter-spacing:3px;text-transform:uppercase;color:#E11D48">Sotuvchi kabineti</p>
+<h2 style="font-size:56px;font-weight:800;line-height:1.1;letter-spacing:-1px">Sharhlar va qaytarishlar</h2>
+</div>
+<div style="display:flex;gap:40px">
+<div style="flex:1;display:flex;flex-direction:column;gap:20px">
+<img loading="lazy" src="img/seller-11-reviews.jpg" alt="Sotuvchi sharhlar sahifasi" style="width:828px;height:518px;object-fit:contain;border-radius:16px;border:1px solid #E7DFDB;box-shadow:0 20px 48px rgba(27,21,32,0.10);background:#FFFFFF">
+<div style="display:flex;flex-direction:column;gap:8px">
+<h3 style="font-size:28px;font-weight:700;line-height:1.2">Xaridorlar sharhlari</h3>
+<p style="font-size:24px;line-height:1.4;color:#5E5664">O‘rtacha baho, «javobsiz» filtri, ochiq javob yozish. Javobda telefon yoki havola yozib bo‘lmaydi.</p>
+</div>
+</div>
+<div style="flex:1;display:flex;flex-direction:column;gap:20px">
+<img loading="lazy" src="img/seller-13-return.jpg" alt="Qaytarish so‘rovi: sotuvchi qarori" style="width:828px;height:518px;object-fit:contain;border-radius:16px;border:1px solid #E7DFDB;box-shadow:0 20px 48px rgba(27,21,32,0.10);background:#FFFFFF">
+<div style="display:flex;flex-direction:column;gap:8px">
+<h3 style="font-size:28px;font-weight:700;line-height:1.2">Qaytarish so‘rovi</h3>
+<p style="font-size:24px;line-height:1.4;color:#5E5664">Qabul qilish yoki sabab bilan rad etish. Yakunlanganda pul va komissiya teskari yoziladi, kerak bo‘lsa tovar omborga qaytadi.</p>
+</div>
+</div>
+</div>
+</section>
+</div></div>
+<div class="frame"><div class="slide"><section id="se-finance" style="background:#FBF7F5;color:#1B1520;font-family:'Inter', Arial, sans-serif;padding:80px 112px 72px;display:flex;flex-direction:column;gap:40px">
+<div style="display:flex;flex-direction:column;gap:8px">
+<p style="font-size:24px;font-weight:700;letter-spacing:3px;text-transform:uppercase;color:#E11D48">Sotuvchi kabineti</p>
+<h2 style="font-size:56px;font-weight:800;line-height:1.1;letter-spacing:-1px">Hisob-kitob va savdo hisoboti</h2>
+</div>
+<div style="display:flex;gap:40px">
+<div style="flex:1;display:flex;flex-direction:column;gap:20px">
+<img loading="lazy" src="img/seller-14-finance.jpg" alt="Sotuvchi hisob-kitob sahifasi" style="width:828px;height:518px;object-fit:contain;border-radius:16px;border:1px solid #E7DFDB;box-shadow:0 20px 48px rgba(27,21,32,0.10);background:#FFFFFF">
+<div style="display:flex;flex-direction:column;gap:8px">
+<h3 style="font-size:28px;font-weight:700;line-height:1.2">Hisob-kitob</h3>
+<p style="font-size:24px;line-height:1.4;color:#5E5664">Komissiya 10%, naqd pulni kuryer oladi — komissiya qarz sifatida hisoblanadi. To‘lovlar tarixi va bank rekvizitlari (moliya tasdiqlaydi).</p>
+</div>
+</div>
+<div style="flex:1;display:flex;flex-direction:column;gap:20px">
+<img loading="lazy" src="img/seller-15-reports.jpg" alt="Savdo hisoboti" style="width:828px;height:518px;object-fit:contain;border-radius:16px;border:1px solid #E7DFDB;box-shadow:0 20px 48px rgba(27,21,32,0.10);background:#FFFFFF">
+<div style="display:flex;flex-direction:column;gap:8px">
+<h3 style="font-size:28px;font-weight:700;line-height:1.2">Savdo hisoboti</h3>
+<p style="font-size:24px;line-height:1.4;color:#5E5664">Sana oralig‘i (92 kungacha), kun yoki hafta: buyurtma, yetkazilgan, bekor, tushum, qaytarilgan, komissiya va top-10 mahsulot.</p>
+</div>
+</div>
+</div>
+</section>
+</div></div>
+<div class="frame"><div class="slide"><section id="d-admin" data-transition="fade" style="background:#17121A;color:#FBF7F5;font-family:'Inter', Arial, sans-serif;padding:128px;display:flex;flex-direction:column;justify-content:center;gap:28px">
+<img loading="lazy" src="img/admin-01-overview.jpg" alt="Admin panel bosh sahifasi" style="position:absolute;left:1000px;top:250px;width:832px;height:520px;object-fit:cover;border-radius:20px;box-shadow:0 40px 100px rgba(0,0,0,0.5)">
+<p style="font-size:160px;font-weight:800;line-height:1;color:#E11D48;width:760px">04</p>
+<h1 style="font-size:88px;font-weight:800;line-height:1.05;letter-spacing:-2px;width:780px">Admin panel</h1>
+<p style="font-size:32px;line-height:1.4;color:#CFC3CA;width:760px">Top.uz jamoasi uchun: moderator, qo‘llab-quvvatlash, moliya va admin rollari — har biri faqat o‘z bo‘limini ko‘radi. Hamma amal audit’ga yoziladi.</p>
+</section>
+</div></div>
+<div class="frame"><div class="slide"><section id="ad-login" style="background:#FBF7F5;color:#1B1520;font-family:'Inter', Arial, sans-serif;padding:80px 112px 72px;display:flex;flex-direction:column;gap:40px">
+<div style="display:flex;flex-direction:column;gap:8px">
+<p style="font-size:24px;font-weight:700;letter-spacing:3px;text-transform:uppercase;color:#E11D48">Admin panel · /login</p>
+<h2 style="font-size:56px;font-weight:800;line-height:1.1;letter-spacing:-1px">Xodim kirishi va majburiy 2FA</h2>
+</div>
+<div style="display:flex;gap:40px">
+<div style="flex:1;display:flex;flex-direction:column;gap:20px">
+<img loading="lazy" src="img/staff-01-login.jpg" alt="Xodim va sotuvchi kirish sahifasi" style="width:828px;height:518px;object-fit:contain;border-radius:16px;border:1px solid #E7DFDB;box-shadow:0 20px 48px rgba(27,21,32,0.10);background:#FFFFFF">
+<div style="display:flex;flex-direction:column;gap:8px">
+<h3 style="font-size:28px;font-weight:700;line-height:1.2">Kirish</h3>
+<p style="font-size:24px;line-height:1.4;color:#5E5664">Xodim va sotuvchi uchun SMS kod bilan. Xodim admin sahifasiga, sotuvchi o‘z kabinetiga yo‘naltiriladi.</p>
+</div>
+</div>
+<div style="flex:1;display:flex;flex-direction:column;gap:20px">
+<img loading="lazy" src="img/staff-02-mfa.jpg" alt="Ikki bosqichli tasdiqlash sozlash" style="width:828px;height:518px;object-fit:contain;border-radius:16px;border:1px solid #E7DFDB;box-shadow:0 20px 48px rgba(27,21,32,0.10);background:#FFFFFF">
+<div style="display:flex;flex-direction:column;gap:8px">
+<h3 style="font-size:28px;font-weight:700;line-height:1.2">Ikki bosqichli tasdiqlash</h3>
+<p style="font-size:24px;line-height:1.4;color:#5E5664">Har bir xodimga authenticator ilova majburiy: QR kod, 10 ta zaxira kod, 12 soatlik tasdiq. Usiz admin endpointlari 403.</p>
+</div>
+</div>
+</div>
+</section>
+</div></div>
+<div class="frame"><div class="slide"><section id="ad-home" style="background:#FBF7F5;color:#1B1520;font-family:'Inter', Arial, sans-serif;padding:80px 112px 72px;display:flex;flex-direction:column;gap:40px">
+<div style="display:flex;flex-direction:column;gap:8px">
+<p style="font-size:24px;font-weight:700;letter-spacing:3px;text-transform:uppercase;color:#E11D48">Admin panel · /admin</p>
+<h2 style="font-size:56px;font-weight:800;line-height:1.1;letter-spacing:-1px">Bosh sahifa</h2>
+</div>
+<div style="display:flex;gap:56px;align-items:start">
+<img loading="lazy" src="img/admin-01-overview.jpg" alt="Admin bosh sahifasi: diqqat talab qiladigan navbatlar" style="width:1160px;height:725px;object-fit:contain;border-radius:16px;border:1px solid #E7DFDB;box-shadow:0 24px 64px rgba(27,21,32,0.12);background:#FFFFFF">
+<div style="flex:1;display:flex;flex-direction:column;gap:22px">
+<h3 style="font-size:30px;font-weight:700">Qanday ishlaydi</h3>
+<p style="font-size:25px;line-height:1.4;color:#463F4C;padding-left:20px;border-left:4px solid #E11D48">«Diqqat talab qiladi» — barcha navbatlar soni bilan: arizalar, moderatsiya, nizolar, bank rekvizitlari, chat shikoyatlari.</p>
+<p style="font-size:25px;line-height:1.4;color:#463F4C;padding-left:20px;border-left:4px solid #E11D48">«Bugun»: buyurtmalar, savdo hajmi, yangi foydalanuvchilar, hozir efirda.</p>
+<p style="font-size:25px;line-height:1.4;color:#463F4C;padding-left:20px;border-left:4px solid #E11D48">Har xodim faqat o‘z roli bo‘limlarini ko‘radi (moliyachi — moliyani, moderator — moderatsiyani).</p>
+</div>
+</div>
+</section>
+</div></div>
+<div class="frame"><div class="slide"><section id="ad-sellers" style="background:#FBF7F5;color:#1B1520;font-family:'Inter', Arial, sans-serif;padding:80px 112px 72px;display:flex;flex-direction:column;gap:40px">
+<div style="display:flex;flex-direction:column;gap:8px">
+<p style="font-size:24px;font-weight:700;letter-spacing:3px;text-transform:uppercase;color:#E11D48">Admin panel · /sellers</p>
+<h2 style="font-size:56px;font-weight:800;line-height:1.1;letter-spacing:-1px">Sotuvchi arizalari</h2>
+</div>
+<div style="display:flex;gap:40px">
+<div style="flex:1;display:flex;flex-direction:column;gap:20px">
+<img loading="lazy" src="img/admin-02-sellers.jpg" alt="Sotuvchi arizalari navbati" style="width:828px;height:518px;object-fit:contain;border-radius:16px;border:1px solid #E7DFDB;box-shadow:0 20px 48px rgba(27,21,32,0.10);background:#FFFFFF">
+<div style="display:flex;flex-direction:column;gap:8px">
+<h3 style="font-size:28px;font-weight:700;line-height:1.2">Navbat</h3>
+<p style="font-size:24px;line-height:1.4;color:#5E5664">Yangi, tekshiruvda, tasdiqlangan, rad etilgan. Eng eski ariza birinchi. STIR va telefon maskalangan.</p>
+</div>
+</div>
+<div style="flex:1;display:flex;flex-direction:column;gap:20px">
+<img loading="lazy" src="img/admin-03-seller-review.jpg" alt="Sotuvchi arizasini tekshirish sahifasi" style="width:828px;height:518px;object-fit:contain;border-radius:16px;border:1px solid #E7DFDB;box-shadow:0 20px 48px rgba(27,21,32,0.10);background:#FFFFFF">
+<div style="display:flex;flex-direction:column;gap:8px">
+<h3 style="font-size:28px;font-weight:700;line-height:1.2">Ariza tekshiruvi</h3>
+<p style="font-size:24px;line-height:1.4;color:#5E5664">Moderator arizani o‘ziga oladi va qaror qiladi. To‘liq STIR’ni ochish audit’ga yoziladi; o‘z arizasini hech kim ko‘rib chiqa olmaydi.</p>
+</div>
+</div>
+</div>
+</section>
+</div></div>
+<div class="frame"><div class="slide"><section id="ad-products" style="background:#FBF7F5;color:#1B1520;font-family:'Inter', Arial, sans-serif;padding:80px 112px 72px;display:flex;flex-direction:column;gap:40px">
+<div style="display:flex;flex-direction:column;gap:8px">
+<p style="font-size:24px;font-weight:700;letter-spacing:3px;text-transform:uppercase;color:#E11D48">Admin panel · /products</p>
+<h2 style="font-size:56px;font-weight:800;line-height:1.1;letter-spacing:-1px">Mahsulot moderatsiyasi</h2>
+</div>
+<div style="display:flex;gap:40px">
+<div style="flex:1;display:flex;flex-direction:column;gap:20px">
+<img loading="lazy" src="img/admin-04-products.jpg" alt="Mahsulotlar moderatsiya navbati" style="width:828px;height:518px;object-fit:contain;border-radius:16px;border:1px solid #E7DFDB;box-shadow:0 20px 48px rgba(27,21,32,0.10);background:#FFFFFF">
+<div style="display:flex;flex-direction:column;gap:8px">
+<h3 style="font-size:28px;font-weight:700;line-height:1.2">Navbat</h3>
+<p style="font-size:24px;line-height:1.4;color:#5E5664">Tekshiruvni kutayotgan, sotuvdagi va rad etilgan mahsulotlar — do‘kon, kategoriya va yuborilgan vaqt bilan.</p>
+</div>
+</div>
+<div style="flex:1;display:flex;flex-direction:column;gap:20px">
+<img loading="lazy" src="img/admin-05-product-review.jpg" alt="Mahsulotni tekshirish sahifasi" style="width:828px;height:518px;object-fit:contain;border-radius:16px;border:1px solid #E7DFDB;box-shadow:0 20px 48px rgba(27,21,32,0.10);background:#FFFFFF">
+<div style="display:flex;flex-direction:column;gap:8px">
+<h3 style="font-size:28px;font-weight:700;line-height:1.2">Tekshiruv</h3>
+<p style="font-size:24px;line-height:1.4;color:#5E5664">Rasm, tavsif, MXIK, variantlar. Ma’qullash yoki sabab bilan rad etish; sotuvdagisini ham olib tashlash mumkin.</p>
+</div>
+</div>
+</div>
+</section>
+</div></div>
+<div class="frame"><div class="slide"><section id="ad-orders" style="background:#FBF7F5;color:#1B1520;font-family:'Inter', Arial, sans-serif;padding:80px 112px 72px;display:flex;flex-direction:column;gap:40px">
+<div style="display:flex;flex-direction:column;gap:8px">
+<p style="font-size:24px;font-weight:700;letter-spacing:3px;text-transform:uppercase;color:#E11D48">Admin panel · /orders</p>
+<h2 style="font-size:56px;font-weight:800;line-height:1.1;letter-spacing:-1px">Buyurtmalar</h2>
+</div>
+<div style="display:flex;gap:40px">
+<div style="flex:1;display:flex;flex-direction:column;gap:20px">
+<img loading="lazy" src="img/admin-07-orders.jpg" alt="Barcha buyurtmalar ro‘yxati" style="width:828px;height:518px;object-fit:contain;border-radius:16px;border:1px solid #E7DFDB;box-shadow:0 20px 48px rgba(27,21,32,0.10);background:#FFFFFF">
+<div style="display:flex;flex-direction:column;gap:8px">
+<h3 style="font-size:28px;font-weight:700;line-height:1.2">Barcha do‘konlar</h3>
+<p style="font-size:24px;line-height:1.4;color:#5E5664">Holat bo‘yicha filtr va «yo‘lda qolib ketgan» buyurtmalar. Ro‘yxatda xaridor telefoni maskalangan.</p>
+</div>
+</div>
+<div style="flex:1;display:flex;flex-direction:column;gap:20px">
+<img loading="lazy" src="img/admin-08-order.jpg" alt="Buyurtma tafsiloti va buxgalteriya yozuvlari" style="width:828px;height:518px;object-fit:contain;border-radius:16px;border:1px solid #E7DFDB;box-shadow:0 20px 48px rgba(27,21,32,0.10);background:#FFFFFF">
+<div style="display:flex;flex-direction:column;gap:8px">
+<h3 style="font-size:28px;font-weight:700;line-height:1.2">Buyurtma va ledger</h3>
+<p style="font-size:24px;line-height:1.4;color:#5E5664">Pastda buxgalteriya yozuvlari (debet/kredit). Xodim firibgarlik gumonida sabab bilan bekor qila oladi.</p>
+</div>
+</div>
+</div>
+</section>
+</div></div>
+<div class="frame"><div class="slide"><section id="ad-returns-finance" style="background:#FBF7F5;color:#1B1520;font-family:'Inter', Arial, sans-serif;padding:80px 112px 72px;display:flex;flex-direction:column;gap:40px">
+<div style="display:flex;flex-direction:column;gap:8px">
+<p style="font-size:24px;font-weight:700;letter-spacing:3px;text-transform:uppercase;color:#E11D48">Admin panel</p>
+<h2 style="font-size:56px;font-weight:800;line-height:1.1;letter-spacing:-1px">Qaytarish, nizolar va moliya</h2>
+</div>
+<div style="display:flex;gap:40px">
+<div style="flex:1;display:flex;flex-direction:column;gap:20px">
+<img loading="lazy" src="img/admin-09-returns.jpg" alt="Qaytarish va nizolar ro‘yxati" style="width:828px;height:518px;object-fit:contain;border-radius:16px;border:1px solid #E7DFDB;box-shadow:0 20px 48px rgba(27,21,32,0.10);background:#FFFFFF">
+<div style="display:flex;flex-direction:column;gap:8px">
+<h3 style="font-size:28px;font-weight:700;line-height:1.2">Qaytarish va nizolar</h3>
+<p style="font-size:24px;line-height:1.4;color:#5E5664">Nizoni xodim hal qiladi: xaridor yoki sotuvchi foydasiga, izoh bilan. Foto-dalillar faqat taraflarga ko‘rinadi.</p>
+</div>
+</div>
+<div style="flex:1;display:flex;flex-direction:column;gap:20px">
+<img loading="lazy" src="img/admin-10-finance.jpg" alt="Moliya: platforma va do‘konlar balanslari" style="width:828px;height:518px;object-fit:contain;border-radius:16px;border:1px solid #E7DFDB;box-shadow:0 20px 48px rgba(27,21,32,0.10);background:#FFFFFF">
+<div style="display:flex;flex-direction:column;gap:8px">
+<h3 style="font-size:28px;font-weight:700;line-height:1.2">Moliya</h3>
+<p style="font-size:24px;line-height:1.4;color:#5E5664">Komissiya daromadi va har do‘kon qarzi ledger’dan. To‘lov bank hujjati raqami bilan qayd etiladi; komissiya foizini faqat moliya o‘zgartiradi.</p>
+</div>
+</div>
+</div>
+</section>
+</div></div>
+<div class="frame"><div class="slide"><section id="ad-promo-delivery" style="background:#FBF7F5;color:#1B1520;font-family:'Inter', Arial, sans-serif;padding:80px 112px 72px;display:flex;flex-direction:column;gap:40px">
+<div style="display:flex;flex-direction:column;gap:8px">
+<p style="font-size:24px;font-weight:700;letter-spacing:3px;text-transform:uppercase;color:#E11D48">Admin panel</p>
+<h2 style="font-size:56px;font-weight:800;line-height:1.1;letter-spacing:-1px">Top.uz promokodlari va yetkazish chegaralari</h2>
+</div>
+<div style="display:flex;gap:40px">
+<div style="flex:1;display:flex;flex-direction:column;gap:20px">
+<img loading="lazy" src="img/admin-11-coupons.jpg" alt="Admin promokodlar sahifasi" style="width:828px;height:518px;object-fit:contain;border-radius:16px;border:1px solid #E7DFDB;box-shadow:0 20px 48px rgba(27,21,32,0.10);background:#FFFFFF">
+<div style="display:flex;flex-direction:column;gap:8px">
+<h3 style="font-size:28px;font-weight:700;line-height:1.2">Promokodlar</h3>
+<p style="font-size:24px;line-height:1.4;color:#5E5664">Top.uz kuponi: chegirmani platforma to‘laydi, do‘kon to‘liq narxni oladi (ledger orqali). Har qanday do‘kon kuponini to‘xtatish mumkin.</p>
+</div>
+</div>
+<div style="flex:1;display:flex;flex-direction:column;gap:20px">
+<img loading="lazy" src="img/admin-12-delivery.jpg" alt="Yetkazib berish chegaralari" style="width:828px;height:518px;object-fit:contain;border-radius:16px;border:1px solid #E7DFDB;box-shadow:0 20px 48px rgba(27,21,32,0.10);background:#FFFFFF">
+<div style="display:flex;flex-direction:column;gap:8px">
+<h3 style="font-size:28px;font-weight:700;line-height:1.2">Yetkazish chegaralari</h3>
+<p style="font-size:24px;line-height:1.4;color:#5E5664">Eng yuqori narx va muddat butun platforma uchun. Chegaradan oshgan eski tarif xaridordan chegara bo‘yicha olinadi.</p>
+</div>
+</div>
+</div>
+</section>
+</div></div>
+<div class="frame"><div class="slide"><section id="ad-reviews" style="background:#FBF7F5;color:#1B1520;font-family:'Inter', Arial, sans-serif;padding:80px 112px 72px;display:flex;flex-direction:column;gap:40px">
+<div style="display:flex;flex-direction:column;gap:8px">
+<p style="font-size:24px;font-weight:700;letter-spacing:3px;text-transform:uppercase;color:#E11D48">Admin panel · /reviews</p>
+<h2 style="font-size:56px;font-weight:800;line-height:1.1;letter-spacing:-1px">Sharhlar moderatsiyasi</h2>
+</div>
+<div style="display:flex;gap:56px;align-items:start">
+<img loading="lazy" src="img/admin-13-reviews.jpg" alt="Sharhlar moderatsiyasi: shikoyat qilingan sharh" style="width:1160px;height:725px;object-fit:contain;border-radius:16px;border:1px solid #E7DFDB;box-shadow:0 24px 64px rgba(27,21,32,0.12);background:#FFFFFF">
+<div style="flex:1;display:flex;flex-direction:column;gap:22px">
+<h3 style="font-size:30px;font-weight:700">Qanday ishlaydi</h3>
+<p style="font-size:25px;line-height:1.4;color:#463F4C;padding-left:20px;border-left:4px solid #E11D48">Sharh darhol chiqadi; xaridorlar shikoyat qilsa, shu navbatga tushadi.</p>
+<p style="font-size:25px;line-height:1.4;color:#463F4C;padding-left:20px;border-left:4px solid #E11D48">Xodim yashiradi (sabab bilan) yoki qoldiradi; yashirilgan sharh reytingdan darhol chiqadi.</p>
+<p style="font-size:25px;line-height:1.4;color:#463F4C;padding-left:20px;border-left:4px solid #E11D48">Har qaror audit’ga yoziladi; xato yashirilgan sharhni qaytarish mumkin.</p>
+</div>
+</div>
+</section>
+</div></div>
+<div class="frame"><div class="slide"><section id="ad-live" style="background:#FBF7F5;color:#1B1520;font-family:'Inter', Arial, sans-serif;padding:80px 112px 72px;display:flex;flex-direction:column;gap:40px">
+<div style="display:flex;flex-direction:column;gap:8px">
+<p style="font-size:24px;font-weight:700;letter-spacing:3px;text-transform:uppercase;color:#E11D48">Admin panel · /live</p>
+<h2 style="font-size:56px;font-weight:800;line-height:1.1;letter-spacing:-1px">Jonli efirlar nazorati</h2>
+</div>
+<div style="display:flex;gap:40px">
+<div style="flex:1;display:flex;flex-direction:column;gap:20px">
+<img loading="lazy" src="img/admin-14-live.jpg" alt="Efirlar ro‘yxati" style="width:828px;height:518px;object-fit:contain;border-radius:16px;border:1px solid #E7DFDB;box-shadow:0 20px 48px rgba(27,21,32,0.10);background:#FFFFFF">
+<div style="display:flex;flex-direction:column;gap:8px">
+<h3 style="font-size:28px;font-weight:700;line-height:1.2">Barcha efirlar</h3>
+<p style="font-size:24px;line-height:1.4;color:#5E5664">Efirda, rejalashtirilgan, tugagan, to‘xtatilgan — do‘kon, vaqt va tomoshabinlar bilan.</p>
+</div>
+</div>
+<div style="flex:1;display:flex;flex-direction:column;gap:20px">
+<img loading="lazy" src="img/admin-15-live-detail.jpg" alt="Efir tafsiloti va to‘xtatish" style="width:828px;height:518px;object-fit:contain;border-radius:16px;border:1px solid #E7DFDB;box-shadow:0 20px 48px rgba(27,21,32,0.10);background:#FFFFFF">
+<div style="display:flex;flex-direction:column;gap:8px">
+<h3 style="font-size:28px;font-weight:700;line-height:1.2">Efir sahifasi</h3>
+<p style="font-size:24px;line-height:1.4;color:#5E5664">Moderator qoidabuzar efirni izoh bilan darhol to‘xtatadi, chat xabarini o‘chiradi yoki tomoshabinni chetlatadi.</p>
+</div>
+</div>
+</div>
+</section>
+</div></div>
+<div class="frame"><div class="slide"><section id="ad-tophour" style="background:#FBF7F5;color:#1B1520;font-family:'Inter', Arial, sans-serif;padding:80px 112px 72px;display:flex;flex-direction:column;gap:40px">
+<div style="display:flex;flex-direction:column;gap:8px">
+<p style="font-size:24px;font-weight:700;letter-spacing:3px;text-transform:uppercase;color:#E11D48">Admin panel · /live/top-hour</p>
+<h2 style="font-size:56px;font-weight:800;line-height:1.1;letter-spacing:-1px">Top Soat afishasi</h2>
+</div>
+<div style="display:flex;gap:56px;align-items:start">
+<img loading="lazy" src="img/admin-16-top-hour.jpg" alt="Admin Top Soat afishasi" style="width:1160px;height:725px;object-fit:contain;border-radius:16px;border:1px solid #E7DFDB;box-shadow:0 24px 64px rgba(27,21,32,0.12);background:#FFFFFF">
+<div style="flex:1;display:flex;flex-direction:column;gap:22px">
+<h3 style="font-size:30px;font-weight:700">Qanday ishlaydi</h3>
+<p style="font-size:25px;line-height:1.4;color:#463F4C;padding-left:20px;border-left:4px solid #E11D48">Har kecha 20:00–22:00 jadvali: qaysi do‘kon qaysi slotda, nechta xaridor «Eslatib qo‘y» bosgan.</p>
+<p style="font-size:25px;line-height:1.4;color:#463F4C;padding-left:20px;border-left:4px solid #E11D48">Xodim efirni sabab bilan Top Soat’dan chiqaradi — efir o‘z vaqtida rejalashtirilgan qoladi.</p>
+<p style="font-size:25px;line-height:1.4;color:#463F4C;padding-left:20px;border-left:4px solid #E11D48">21:30 — «oltin» qism: sotuvchilar oldindan qo‘ygan oltin chegirmalar shu paytda yonadi.</p>
+</div>
+</div>
+</section>
+</div></div>
+<div class="frame"><div class="slide"><section id="ad-storefront" style="background:#FBF7F5;color:#1B1520;font-family:'Inter', Arial, sans-serif;padding:80px 112px 72px;display:flex;flex-direction:column;gap:40px">
+<div style="display:flex;flex-direction:column;gap:8px">
+<p style="font-size:24px;font-weight:700;letter-spacing:3px;text-transform:uppercase;color:#E11D48">Admin panel · /storefront</p>
+<h2 style="font-size:56px;font-weight:800;line-height:1.1;letter-spacing:-1px">Sayt boshqaruvi</h2>
+</div>
+<div style="display:flex;gap:56px;align-items:start">
+<img loading="lazy" src="img/admin-18-storefront.jpg" alt="Sayt boshqaruvi: bannerlar" style="width:1160px;height:725px;object-fit:contain;border-radius:16px;border:1px solid #E7DFDB;box-shadow:0 24px 64px rgba(27,21,32,0.12);background:#FFFFFF">
+<div style="flex:1;display:flex;flex-direction:column;gap:22px">
+<h3 style="font-size:30px;font-weight:700">Qanday ishlaydi</h3>
+<p style="font-size:25px;line-height:1.4;color:#463F4C;padding-left:20px;border-left:4px solid #E11D48">Bannerlar: rasm, uz/ru matn, tugma, havola, muddat, tartib (12 tagacha).</p>
+<p style="font-size:25px;line-height:1.4;color:#463F4C;padding-left:20px;border-left:4px solid #E11D48">Bo‘limlar: qo‘lda tanlangan, yangi, chegirmali, ommabop, kategoriya yoki do‘kon bo‘yicha.</p>
+<p style="font-size:25px;line-height:1.4;color:#463F4C;padding-left:20px;border-left:4px solid #E11D48">Sozlamalar: e’lon qatori, SEO, kontaktlar. Saqlangan o‘zgarish saytda darhol ko‘rinadi.</p>
+</div>
+</div>
+</section>
+</div></div>
+<div class="frame"><div class="slide"><section id="ad-cat-users" style="background:#FBF7F5;color:#1B1520;font-family:'Inter', Arial, sans-serif;padding:80px 112px 72px;display:flex;flex-direction:column;gap:40px">
+<div style="display:flex;flex-direction:column;gap:8px">
+<p style="font-size:24px;font-weight:700;letter-spacing:3px;text-transform:uppercase;color:#E11D48">Admin panel</p>
+<h2 style="font-size:56px;font-weight:800;line-height:1.1;letter-spacing:-1px">Kategoriyalar va foydalanuvchilar</h2>
+</div>
+<div style="display:flex;gap:40px">
+<div style="flex:1;display:flex;flex-direction:column;gap:20px">
+<img loading="lazy" src="img/admin-06-categories.jpg" alt="Kategoriyalar boshqaruvi" style="width:828px;height:518px;object-fit:contain;border-radius:16px;border:1px solid #E7DFDB;box-shadow:0 20px 48px rgba(27,21,32,0.10);background:#FFFFFF">
+<div style="display:flex;flex-direction:column;gap:8px">
+<h3 style="font-size:28px;font-weight:700;line-height:1.2">Kategoriyalar</h3>
+<p style="font-size:24px;line-height:1.4;color:#5E5664">Daraxt, uz/ru nomlar, manzil (slug) va MXIK kodi. Yashirilgan kategoriya mahsulotlari bilan saytdan chiqadi.</p>
+</div>
+</div>
+<div style="flex:1;display:flex;flex-direction:column;gap:20px">
+<img loading="lazy" src="img/admin-20-users.jpg" alt="Foydalanuvchilar ro‘yxati" style="width:828px;height:518px;object-fit:contain;border-radius:16px;border:1px solid #E7DFDB;box-shadow:0 20px 48px rgba(27,21,32,0.10);background:#FFFFFF">
+<div style="display:flex;flex-direction:column;gap:8px">
+<h3 style="font-size:28px;font-weight:700;line-height:1.2">Foydalanuvchilar</h3>
+<p style="font-size:24px;line-height:1.4;color:#5E5664">Raqam bo‘yicha qidiruv, rollar berish, bloklash (barcha sessiyalari darhol bekor). Oxirgi SUPER_ADMIN’ni olib bo‘lmaydi.</p>
+</div>
+</div>
+</div>
+</section>
+</div></div>
+<div class="frame"><div class="slide"><section id="ad-legal-flags" style="background:#FBF7F5;color:#1B1520;font-family:'Inter', Arial, sans-serif;padding:80px 112px 72px;display:flex;flex-direction:column;gap:40px">
+<div style="display:flex;flex-direction:column;gap:8px">
+<p style="font-size:24px;font-weight:700;letter-spacing:3px;text-transform:uppercase;color:#E11D48">Admin panel</p>
+<h2 style="font-size:56px;font-weight:800;line-height:1.1;letter-spacing:-1px">Huquqiy hujjatlar va funksiya sozlamalari</h2>
+</div>
+<div style="display:flex;gap:40px">
+<div style="flex:1;display:flex;flex-direction:column;gap:20px">
+<img loading="lazy" src="img/admin-21-legal.jpg" alt="Huquqiy hujjatlar versiyalari" style="width:828px;height:518px;object-fit:contain;border-radius:16px;border:1px solid #E7DFDB;box-shadow:0 20px 48px rgba(27,21,32,0.10);background:#FFFFFF">
+<div style="display:flex;flex-direction:column;gap:8px">
+<h3 style="font-size:28px;font-weight:700;line-height:1.2">Huquqiy hujjatlar</h3>
+<p style="font-size:24px;line-height:1.4;color:#5E5664">Maxfiylik siyosati, shartlar, sotuvchi shartnomasi — uz/ru/en, versiyali. Hozirgi matnlar «loyiha»: yurist tasdig‘i kerak.</p>
+</div>
+</div>
+<div style="flex:1;display:flex;flex-direction:column;gap:20px">
+<img loading="lazy" src="img/admin-22-flags.jpg" alt="Funksiya sozlamalari (feature flags)" style="width:828px;height:518px;object-fit:contain;border-radius:16px;border:1px solid #E7DFDB;box-shadow:0 20px 48px rgba(27,21,32,0.10);background:#FFFFFF">
+<div style="display:flex;flex-direction:column;gap:8px">
+<h3 style="font-size:28px;font-weight:700;line-height:1.2">Funksiya sozlamalari</h3>
+<p style="font-size:24px;line-height:1.4;color:#5E5664">Keyingi bosqich imkoniyatlarini (affiliate, AI yordamchi va b.) kod chiqarmasdan yoqish/o‘chirish; o‘zgarish audit’da.</p>
+</div>
+</div>
+</div>
+</section>
+</div></div>
+<div class="frame"><div class="slide"><section id="ad-system-audit" style="background:#FBF7F5;color:#1B1520;font-family:'Inter', Arial, sans-serif;padding:80px 112px 72px;display:flex;flex-direction:column;gap:40px">
+<div style="display:flex;flex-direction:column;gap:8px">
+<p style="font-size:24px;font-weight:700;letter-spacing:3px;text-transform:uppercase;color:#E11D48">Admin panel</p>
+<h2 style="font-size:56px;font-weight:800;line-height:1.1;letter-spacing:-1px">Tizim holati va harakatlar jurnali</h2>
+</div>
+<div style="display:flex;gap:40px">
+<div style="flex:1;display:flex;flex-direction:column;gap:20px">
+<img loading="lazy" src="img/admin-23-system.jpg" alt="Tizim holati sahifasi" style="width:828px;height:518px;object-fit:contain;border-radius:16px;border:1px solid #E7DFDB;box-shadow:0 20px 48px rgba(27,21,32,0.10);background:#FFFFFF">
+<div style="display:flex;flex-direction:column;gap:8px">
+<h3 style="font-size:28px;font-weight:700;line-height:1.2">Tizim holati</h3>
+<p style="font-size:24px;line-height:1.4;color:#5E5664">Fon navbati, worker’lar, to‘xtagan hodisalar. Demoda worker ishga tushirilmagan — sahifa buni qizil ogohlantirish bilan ko‘rsatyapti.</p>
+</div>
+</div>
+<div style="flex:1;display:flex;flex-direction:column;gap:20px">
+<img loading="lazy" src="img/admin-24-audit.jpg" alt="Harakatlar jurnali (audit)" style="width:828px;height:518px;object-fit:contain;border-radius:16px;border:1px solid #E7DFDB;box-shadow:0 20px 48px rgba(27,21,32,0.10);background:#FFFFFF">
+<div style="display:flex;flex-direction:column;gap:8px">
+<h3 style="font-size:28px;font-weight:700;line-height:1.2">Harakatlar jurnali</h3>
+<p style="font-size:24px;line-height:1.4;color:#5E5664">Kim, qachon, nima qildi: kirish, rol, moderatsiya, pul. Jurnalni o‘zgartirib yoki o‘chirib bo‘lmaydi (bazada himoyalangan).</p>
+</div>
+</div>
+</div>
+</section>
+</div></div>
+<div class="frame"><div class="slide"><section id="d-tech" data-transition="fade" style="background:#17121A;color:#FBF7F5;font-family:'Inter', Arial, sans-serif;padding:128px;display:flex;flex-direction:column;justify-content:center;gap:28px">
+<p style="font-size:160px;font-weight:800;line-height:1;color:#E11D48">05</p>
+<h1 style="font-size:88px;font-weight:800;line-height:1.05;letter-spacing:-2px;width:1300px">Texnik asos va ishga tushirish</h1>
+<p style="font-size:32px;line-height:1.4;color:#CFC3CA;width:1200px">Tizim qanday qurilgan, pul va ma’lumot qanday himoyalangan, sifat qanday tekshiriladi va ishga tushishgacha nima qoldi.</p>
+</section>
+</div></div>
+<div class="frame"><div class="slide"><section id="te-arch" style="background:#FBF7F5;color:#1B1520;font-family:'Inter', Arial, sans-serif;padding:80px 112px 72px;display:flex;flex-direction:column;gap:36px">
+<div style="display:flex;flex-direction:column;gap:8px">
+<p style="font-size:24px;font-weight:700;letter-spacing:3px;text-transform:uppercase;color:#E11D48">Arxitektura</p>
+<h2 style="font-size:56px;font-weight:800;line-height:1.1;letter-spacing:-1px">Bitta API, uchta mijoz, tashqi xizmatlar adapter orqali</h2>
+</div>
+<div style="display:flex;gap:40px;align-items:stretch">
+<div style="flex:1;display:flex;flex-direction:column;align-items:stretch;gap:12px">
+<div style="display:flex;gap:20px">
+<div style="flex:1;display:flex;flex-direction:column;gap:6px;background:#FFFFFF;border:1px solid #EDE4E0;border-radius:16px;padding:24px 28px">
+<h3 style="font-size:28px;font-weight:700">Web — Next.js 16</h3>
+<p style="font-size:24px;line-height:1.35;color:#5E5664">Sayt, sotuvchi kabineti, admin. BFF: tokenlar faqat httpOnly cookie’da.</p>
+</div>
+<div style="flex:1;display:flex;flex-direction:column;gap:6px;background:#FFFFFF;border:1px solid #EDE4E0;border-radius:16px;padding:24px 28px">
+<h3 style="font-size:28px;font-weight:700">Mobil — Flutter</h3>
+<p style="font-size:24px;line-height:1.35;color:#5E5664">Android/iOS. Tokenlar Keychain va Keystore’da.</p>
+</div>
+</div>
+<x-shape kind="arrow-down" style="width:40px;height:40px;background:#E11D48;align-self:center"></x-shape>
+<div style="display:flex;flex-direction:column;gap:6px;background:#17121A;border-radius:16px;padding:24px 28px">
+<h3 style="font-size:28px;font-weight:700;color:#FBF7F5">API — NestJS, modulli monolit</h3>
+<p style="font-size:24px;line-height:1.35;color:#CFC3CA">27 modul: auth, sotuvchilar, katalog, buyurtma, ledger, qaytarish, efir, sharh, kupon, yetkazish… + alohida worker (outbox, SMS, muddatlar).</p>
+</div>
+<x-shape kind="arrow-down" style="width:40px;height:40px;background:#E11D48;align-self:center"></x-shape>
+<div style="display:flex;gap:20px">
+<div style="flex:1;display:flex;flex-direction:column;gap:6px;background:#FFFFFF;border:1px solid #EDE4E0;border-radius:16px;padding:24px 28px">
+<h3 style="font-size:28px;font-weight:700">PostgreSQL 16</h3>
+<p style="font-size:24px;line-height:1.35;color:#5E5664">Buyurtma, ledger, audit; 34 migratsiya.</p>
+</div>
+<div style="flex:1;display:flex;flex-direction:column;gap:6px;background:#FFFFFF;border:1px solid #EDE4E0;border-radius:16px;padding:24px 28px">
+<h3 style="font-size:28px;font-weight:700">Redis 7</h3>
+<p style="font-size:24px;line-height:1.35;color:#5E5664">Sessiya bekor, limitlar, kesh.</p>
+</div>
+<div style="flex:1;display:flex;flex-direction:column;gap:6px;background:#FFFFFF;border:1px solid #EDE4E0;border-radius:16px;padding:24px 28px">
+<h3 style="font-size:28px;font-weight:700">S3 saqlash</h3>
+<p style="font-size:24px;line-height:1.35;color:#5E5664">Rasmlar, shifrlangan hujjatlar.</p>
+</div>
+</div>
+</div>
+<div style="width:500px;display:flex;flex-direction:column;gap:16px;background:#FFF4EC;border:2px dashed #F97316;border-radius:20px;padding:28px">
+<h3 style="font-size:28px;font-weight:700;color:#9A3412">Tashqi xizmatlar</h3>
+<p style="font-size:24px;line-height:1.4;color:#463F4C"><b>Cloudflare Stream</b> — efir videosi (RTMPS kirish, HLS tomosha), imzolangan webhook.</p>
+<p style="font-size:24px;line-height:1.4;color:#463F4C"><b>Centrifugo</b> — real vaqt; ishlamasa polling.</p>
+<p style="font-size:24px;line-height:1.4;color:#463F4C"><b>SMS gateway</b> — OTP va xabarlar; provayder tanlanmagan.</p>
+<p style="font-size:24px;line-height:1.4;color:#463F4C"><b>To‘lov, kuryer, push</b> — interfeyslar tayyor, shartnomalar kutilmoqda.</p>
+</div>
+</div>
+</section>
+</div></div>
+<div class="frame"><div class="slide"><section id="te-security" style="background:#FBF7F5;color:#1B1520;font-family:'Inter', Arial, sans-serif;padding:80px 112px 72px;display:flex;flex-direction:column;gap:40px">
+<div style="display:flex;flex-direction:column;gap:8px">
+<p style="font-size:24px;font-weight:700;letter-spacing:3px;text-transform:uppercase;color:#E11D48">Xavfsizlik va pul</p>
+<h2 style="font-size:56px;font-weight:800;line-height:1.1;letter-spacing:-1px">Nima kafolatlangan</h2>
+</div>
+<div style="display:grid;grid-template-columns:1fr 1fr 1fr;gap:28px">
+<div style="display:flex;flex-direction:column;gap:12px;background:#FFFFFF;border:1px solid #EDE4E0;border-radius:20px;padding:36px">
+<x-icon name="Lock" style="color:#E11D48;width:48px;height:48px"></x-icon>
+<h3 style="font-size:30px;font-weight:700">Kirish</h3>
+<p style="font-size:24px;line-height:1.4;color:#5E5664">SMS kod, 15 daqiqalik token, aylanma refresh. Chiqish va bloklash darhol kuchga kiradi. Xodimga 2FA majburiy.</p>
+</div>
+<div style="display:flex;flex-direction:column;gap:12px;background:#FFFFFF;border:1px solid #EDE4E0;border-radius:20px;padding:36px">
+<x-icon name="Key" style="color:#E11D48;width:48px;height:48px"></x-icon>
+<h3 style="font-size:30px;font-weight:700">Ruxsatlar</h3>
+<p style="font-size:24px;line-height:1.4;color:#5E5664">Hamma narsa avval yopiq (default deny). Boshqa do‘kon yoki xaridor ma’lumoti — 404. O‘z do‘konini moderatsiya qilib bo‘lmaydi.</p>
+</div>
+<div style="display:flex;flex-direction:column;gap:12px;background:#FFFFFF;border:1px solid #EDE4E0;border-radius:20px;padding:36px">
+<x-icon name="Database" style="color:#E11D48;width:48px;height:48px"></x-icon>
+<h3 style="font-size:30px;font-weight:700">Shaxsiy ma’lumot</h3>
+<p style="font-size:24px;line-height:1.4;color:#5E5664">STIR, pasport, bank hisobi, hujjatlar AES-256-GCM bilan shifrlangan. Ochilishi audit’da. Rasmlardan GPS o‘chiriladi.</p>
+</div>
+<div style="display:flex;flex-direction:column;gap:12px;background:#FFFFFF;border:1px solid #EDE4E0;border-radius:20px;padding:36px">
+<x-icon name="Chart" style="color:#F97316;width:48px;height:48px"></x-icon>
+<h3 style="font-size:30px;font-weight:700">Pul</h3>
+<p style="font-size:24px;line-height:1.4;color:#5E5664">Faqat tiyinda, butun son. Ikki tomonlama ledger — balanssiz yozuvni baza qabul qilmaydi. Har hodisa bir marta.</p>
+</div>
+<div style="display:flex;flex-direction:column;gap:12px;background:#FFFFFF;border:1px solid #EDE4E0;border-radius:20px;padding:36px">
+<x-icon name="Check" style="color:#F97316;width:48px;height:48px"></x-icon>
+<h3 style="font-size:30px;font-weight:700">Poygalar</h3>
+<p style="font-size:24px;line-height:1.4;color:#5E5664">Checkout, qaytarish, to‘lov — Idempotency-Key bilan. 20 ta bir vaqtdagi checkout 5 dona uchun aniq 5 buyurtma beradi.</p>
+</div>
+<div style="display:flex;flex-direction:column;gap:12px;background:#FFFFFF;border:1px solid #EDE4E0;border-radius:20px;padding:36px">
+<x-icon name="Globe" style="color:#F97316;width:48px;height:48px"></x-icon>
+<h3 style="font-size:30px;font-weight:700">Web</h3>
+<p style="font-size:24px;line-height:1.4;color:#5E5664">Har sahifada nonce’li CSP, CSRF himoyasi, IP va foydalanuvchi bo‘yicha so‘rov limitlari.</p>
+</div>
+</div>
+</section>
+</div></div>
+<div class="frame"><div class="slide"><section id="te-quality" style="background:#17121A;color:#FBF7F5;font-family:'Inter', Arial, sans-serif;padding:96px 112px 96px;display:flex;flex-direction:column;justify-content:space-between">
+<div style="display:flex;flex-direction:column;gap:8px">
+<p style="font-size:24px;font-weight:700;letter-spacing:3px;text-transform:uppercase;color:#F97316">Sifat</p>
+<h2 style="font-size:56px;font-weight:800;line-height:1.1;letter-spacing:-1px">Har o‘zgarish avtomatik tekshiriladi</h2>
+</div>
+<div style="display:grid;grid-template-columns:1fr 1fr 1fr;gap:56px 40px">
+<div style="display:flex;flex-direction:column;gap:8px">
+<p style="font-size:120px;font-weight:800;line-height:1;color:#E11D48">47</p>
+<p style="font-size:28px;line-height:1.35;color:#CFC3CA">API integratsiya test fayli — haqiqiy PostgreSQL va Redis bilan, mock baza yo‘q</p>
+</div>
+<div style="display:flex;flex-direction:column;gap:8px">
+<p style="font-size:120px;font-weight:800;line-height:1;color:#E11D48">18</p>
+<p style="font-size:28px;line-height:1.35;color:#CFC3CA">Web E2E ssenariy fayli — brauzerda, haqiqiy API bilan</p>
+</div>
+<div style="display:flex;flex-direction:column;gap:8px">
+<p style="font-size:120px;font-weight:800;line-height:1;color:#E11D48">17</p>
+<p style="font-size:28px;line-height:1.35;color:#CFC3CA">Mobil test fayli — widget, router, API kontrakti</p>
+</div>
+<div style="display:flex;flex-direction:column;gap:8px">
+<p style="font-size:120px;font-weight:800;line-height:1;color:#F97316">6</p>
+<p style="font-size:28px;line-height:1.35;color:#CFC3CA">CI tekshiruvi: API+Web, E2E, mobil, Android build, Docker, maxfiy kalit skaneri</p>
+</div>
+<div style="display:flex;flex-direction:column;gap:8px">
+<p style="font-size:120px;font-weight:800;line-height:1;color:#F97316">34</p>
+<p style="font-size:28px;line-height:1.35;color:#CFC3CA">baza migratsiyasi — checksum bilan, tahrirlab bo‘lmaydi</p>
+</div>
+<div style="display:flex;flex-direction:column;gap:8px">
+<p style="font-size:120px;font-weight:800;line-height:1;color:#F97316">CSP</p>
+<p style="font-size:28px;line-height:1.35;color:#CFC3CA">E2E’da har sahifada xavfsizlik siyosati buzilsa test yiqiladi</p>
+</div>
+</div>
+</section>
+</div></div>
+<div class="frame"><div class="slide"><section id="te-status" style="background:#FBF7F5;color:#1B1520;font-family:'Inter', Arial, sans-serif;padding:80px 112px 72px;display:flex;flex-direction:column;gap:40px">
+<div style="display:flex;flex-direction:column;gap:8px">
+<p style="font-size:24px;font-weight:700;letter-spacing:3px;text-transform:uppercase;color:#E11D48">Holat</p>
+<h2 style="font-size:56px;font-weight:800;line-height:1.1;letter-spacing:-1px">Kod tayyor — qolgani tashqi qarorlar</h2>
+</div>
+<div style="display:flex;gap:40px">
+<div style="flex:1;display:flex;flex-direction:column;gap:16px;background:#FFFFFF;border:1px solid #EDE4E0;border-radius:20px;padding:40px">
+<div style="display:flex;align-items:center;gap:16px"><x-icon name="CheckCircle" style="color:#15803D;width:44px;height:44px"></x-icon><h3 style="font-size:34px;font-weight:700">Tayyor (kodda)</h3></div>
+<ul style="font-size:26px;line-height:1.55;color:#463F4C">
+<li>Sayt, ilova, sotuvchi kabineti, admin panel</li>
+<li>Efir, Top Soat, flash va oltin chegirmalar</li>
+<li>Buyurtma, naqd to‘lov, qaytarish, nizolar</li>
+<li>Ledger, komissiya, Top.uz kuponlari</li>
+<li>Sharhlar, sevimlilar, yetkazish tariflari</li>
+<li>Rus tili, SEO, backup va tiklash sinovi</li>
+<li>Ishga tushirish runbooki (DEPLOYMENT.md)</li>
+</ul>
+</div>
+<div style="flex:1;display:flex;flex-direction:column;gap:16px;background:#FFF4EC;border:2px solid #F97316;border-radius:20px;padding:40px">
+<div style="display:flex;align-items:center;gap:16px"><x-icon name="Warning" style="color:#C2410C;width:44px;height:44px"></x-icon><h3 style="font-size:34px;font-weight:700">Egasining qarori / akkaunt kerak</h3></div>
+<ul style="font-size:26px;line-height:1.55;color:#463F4C">
+<li>SMS gateway — usiz production ishga tushmaydi</li>
+<li>Server / cloud provayderi</li>
+<li>Cloudflare Stream akkaunti, real telefonda sinov</li>
+<li>Onlayn to‘lov (Click, Payme, Uzum), kuryer API</li>
+<li>Push (Firebase), App Store / Google Play akkauntlari</li>
+<li>Yurist: oferta, maxfiylik, qaytarish muddati</li>
+<li>Buxgalter: fiskal chek (OFD), komissiya solig‘i</li>
+</ul>
+</div>
+</div>
+</section>
+</div></div>
+<div class="frame"><div class="slide"><section id="end" data-transition="fade" style="background:#17121A;color:#FBF7F5;font-family:'Inter', Arial, sans-serif;padding:128px;display:flex;flex-direction:column;justify-content:space-between">
+<div style="position:absolute;left:0px;top:0px;width:1920px;height:12px;background:linear-gradient(90deg, #E11D48 0%, #F97316 100%)"></div>
+<div style="display:flex;flex-direction:column;gap:16px">
+<p style="font-size:26px;font-weight:700;letter-spacing:4px;text-transform:uppercase;color:#F97316">Keyingi qadam</p>
+<h1 style="font-size:88px;font-weight:800;line-height:1.05;letter-spacing:-2px;width:1500px">Ishga tushirish uchun to‘rtta qaror</h1>
+</div>
+<div style="display:grid;grid-template-columns:1fr 1fr 1fr 1fr;gap:28px">
+<div style="display:flex;flex-direction:column;gap:12px;border-top:4px solid #E11D48;padding-top:24px">
+<p style="font-size:56px;font-weight:800;color:#E11D48">1</p>
+<p style="font-size:28px;line-height:1.35">SMS provayderini tanlash va shartnoma</p>
+</div>
+<div style="display:flex;flex-direction:column;gap:12px;border-top:4px solid #E11D48;padding-top:24px">
+<p style="font-size:56px;font-weight:800;color:#E11D48">2</p>
+<p style="font-size:28px;line-height:1.35">Server provayderi — runbook bo‘yicha joylash</p>
+</div>
+<div style="display:flex;flex-direction:column;gap:12px;border-top:4px solid #F97316;padding-top:24px">
+<p style="font-size:56px;font-weight:800;color:#F97316">3</p>
+<p style="font-size:28px;line-height:1.35">Cloudflare Stream akkaunti va telefonlarda sinov</p>
+</div>
+<div style="display:flex;flex-direction:column;gap:12px;border-top:4px solid #F97316;padding-top:24px">
+<p style="font-size:56px;font-weight:800;color:#F97316">4</p>
+<p style="font-size:28px;line-height:1.35">Yurist matnlari, so‘ng do‘konlarga chiqish</p>
+</div>
+</div>
+<p style="font-size:32px;color:#CFC3CA">Top.uz — efirda ko‘ring, shu zahoti sotib oling.</p>
+</section>
+</div></div>
+<footer>Top.uz · O‘zbekiston uchun jonli savdo marketpleysi · 2026</footer>
+<script>
+function fit(){document.querySelectorAll('.frame').forEach(function(f){f.firstElementChild.style.transform='scale('+(f.clientWidth/1920)+')';});}
+addEventListener('resize',fit);fit();
+</script>
+</body></html>
